@@ -651,7 +651,8 @@ if !( "skipExplosive" in mptest_options ) then {
     private _explosive = createVehicle ["IEDLandSmall_Remote_Ammo", [1704, 5330, 0], [], 0, "CAN_COLLIDE"];
     private _target = createVehicle ["B_Quadbike_01_F", [1706, 5330, 0], [], 0, "CAN_COLLIDE"];
     private _codes = keys ace_explosives_cellphoneIEDs;
-    isNil { [_player1, _explosive, "IEDLandSmall_Remote_Mag", [configFile >> "ACE_Triggers" >> "Cellphone"]] call ace_explosives_fnc_addCellphoneIED };
+    private _armed = [_player1, "arm", [_explosive]] call _fnc_ask;
+    ["P09", _armed isEqualTo [true, false], format ["phone of client 1 is a detonator, without a cellphone | %1", _armed]] call _fnc_check;
     [{ count ace_explosives_cellphoneIEDs > count _codes }, 10] call _fnc_waitFor;
     private _code = ((keys ace_explosives_cellphoneIEDs) - _codes) param [0, ""];
     uiSleep 1;

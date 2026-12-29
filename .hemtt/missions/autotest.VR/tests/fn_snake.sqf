@@ -172,7 +172,6 @@
         // Other screens
         PRESS("clear");
         ["back in the folder", [zrn_phone_state, zrn_phone_list, zrn_phone_app, ctrlShown GROUP], ["list", "apps", "", false]] EQ;
-        PRESS("select");
         uiSleep 0.5;
         _snake = +zrn_phone_snake;
         PRESS("select");

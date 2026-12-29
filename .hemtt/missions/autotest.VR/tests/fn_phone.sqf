@@ -336,7 +336,9 @@
         deleteVehicle _holder;
         CLEAN;
         player addItem "ZRN_Phone";
-        ["personal one once it is gone", [{at_p1 in zrn_phone_carried}, 10] WAIT] OK;
+        ["the personal number stays on the new phone", [{_this in zrn_phone_carried}, 10, _new] WAIT] OK;
+        ["same number", [player] call zrn_phone_fnc_getNumber, zrn_phone_personalNumbers get getPlayerUID player] EQ;
+        at_p1 = _new;
     }],
 
     ["AI unit with a number", {
@@ -422,7 +424,6 @@
         [player, _explosive, "IEDLandSmall_Remote_Mag", [configFile >> "ACE_Triggers" >> "Cellphone"]] call ace_explosives_fnc_addCellphoneIED;
         ["code", [{count ace_explosives_cellphoneIEDs > _this}, 5, count _before] WAIT] OK;
         private _code = ((keys ace_explosives_cellphoneIEDs) - _before) param [0, ""];
-        ["number is saved on the phone", [{(((zrn_phone_carried get (_this select 0)) select 7) findIf {(_x select 1) == (_this select 1)}) != -1}, 5, [_device, _code]] WAIT] OK;
         isNil {[at_p1] call zrn_phone_fnc_openPhone};
         ["open", [{!isNull DISP}, 3] WAIT] OK;
         zrn_phone_list = "quick";

@@ -38,7 +38,7 @@ param(
     [int] $TimeoutMinutes = 35,
     [int] $Port = 2402,
     # Workshop IDs to load besides this mod. CBA_A3 = 450814997, ACE3 = 463939057, ACRE2 = 751965892, ZEN = 1779063631.
-    [string[]] $Workshop = @('450814997'),
+    [string[]] $Workshop = @('450814997', '463939057'),
     # Don't check for a loaded Ollama model.
     [switch] $NoGpuCheck
 )

@@ -50,7 +50,7 @@ mptest_dialTones = [];
 ["zrn_phone_message", { mptest_messages pushBack [_this select 0, (_this select 1) select 2, round (serverTime * 10) / 10] }] call CBA_fnc_addEventHandler;
 ["zrn_phone_messageDelivered", { mptest_delivered pushBack (_this select 0) }] call CBA_fnc_addEventHandler;
 ["zrn_phone_power", { mptest_power pushBack (_this select [0, 2]) }] call CBA_fnc_addEventHandler;
-["ace_explosives_dialTone", { mptest_dialTones pushBack (_this select [0, 2]) }] call CBA_fnc_addEventHandler;
+["zrn_phone_dialTone", { mptest_dialTones pushBack (_this select [0, 2]) }] call CBA_fnc_addEventHandler;
 
 // API events for the server only
 mptest_transmitting = [];

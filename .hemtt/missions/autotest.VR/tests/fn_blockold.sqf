@@ -25,6 +25,9 @@
         // Contact on the card, only in memory
         zrn_phone_contacts = [["Karte", "4713"]];
         CLEAN;
+        // Nothing left from other suites, the number keeps everything
+        {_y set ["contacts", []]; _y set ["explosives", []]} forEach zrn_phone_sims;
+        zrn_phone_blockedDevices = createHashMap;
         player addItem "ZRN_Phone";
         ["ready", [{count zrn_phone_carried == 1}, 20] WAIT] OK;
         at_n1 = OWN;
@@ -220,14 +223,14 @@
         private _count = zrn_phone_deviceCount;
         zrn_phone_deviceNumbers = createHashMap;
         zrn_phone_blockedDevices = createHashMap;
-        for "_i" from 1 to 997 do {zrn_phone_deviceNumbers set [format ["ZRN_Phone_%1", _i], "0"]};
-        zrn_phone_blockedDevices set ["ZRN_Phone_998", createHashMap];
-        zrn_phone_blockedDevices set ["ZRN_Phone_999", createHashMap];
-        at_other addItem "ZRN_Phone_998";
-        ["the one that is gone", ["5550000"] call zrn_phone_fnc_createDevice, "ZRN_Phone_999"] EQ;
+        for "_i" from 1 to 999 do {if !(_i in [500, 501]) then {zrn_phone_deviceNumbers set [format ["ZRN_Phone_%1", _i], "0"]}}; // Other suites have not used these two
+        zrn_phone_blockedDevices set ["ZRN_Phone_500", createHashMap];
+        zrn_phone_blockedDevices set ["ZRN_Phone_501", createHashMap];
+        at_other addItem "ZRN_Phone_500";
+        ["the one that is gone", ["5550000"] call zrn_phone_fnc_createDevice, "ZRN_Phone_501"] EQ;
         ["then none", ["5550001"] call zrn_phone_fnc_createDevice, ""] EQ;
-        ["the other one stays", keys zrn_phone_blockedDevices, ["ZRN_Phone_998"]] EQ;
-        at_other removeItem "ZRN_Phone_998";
+        ["the other one stays", keys zrn_phone_blockedDevices, ["ZRN_Phone_500"]] EQ;
+        at_other removeItem "ZRN_Phone_500";
         zrn_phone_sims deleteAt "5550000";
         zrn_phone_deviceNumbers = _deviceNumbers;
         zrn_phone_blockedDevices = _blocked;

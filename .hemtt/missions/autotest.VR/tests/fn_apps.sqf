@@ -32,7 +32,7 @@
         at_appLog = [];
         // Messages of other suites would be shown on the start screen
         zrn_phone_pending = createHashMap;
-        {_y set ["messages", []]} forEach zrn_phone_sims;
+        {_y set ["messages", []]; _y set ["explosives", []]} forEach zrn_phone_sims;
         player addItem "ZRN_Phone";
         ["ready", [{count zrn_phone_carried == 1}, 15] WAIT] OK;
         at_device = PHONES param [0, ""];
@@ -217,7 +217,7 @@
 
         // In an application
         EXTRA(1); TYPE("0001"); PRESS("select"); PRESS("end");
-        PRESS("select"); PRESS("up"); PRESS("select"); PRESS("select"); PRESS("select"); PRESS("select");
+        PRESS("select"); PRESS("up"); PRESS("select"); PRESS("select"); PRESS("select");
         ["Snake is running", [zrn_phone_app, zrn_phone_snakeState], ["ZRN_Snake", 2]] EQ;
         ["pauses Snake", [{zrn_phone_snakeState == 1 && {TXT(10) == LOC("Timer")}}, 4] WAIT] OK;
         PRESS("5");

@@ -253,6 +253,15 @@ private _result = switch ( _action ) do {
         [[{ isNull objectParent player }, 10] call autotest_fnc_waitFor]
     };
 
+    // connects an explosive with the phone, like ACE Explosives does after placing it. [explosive] -> [phone is a detonator, has a cellphone]
+    case "arm": {
+        _arguments params ["_explosive"];
+        [{ !isNull _this }, 10, _explosive] call autotest_fnc_waitFor;
+        private _isDetonator = "ACE_Cellphone" in (player call ace_explosives_fnc_getDetonators);
+        isNil { [player, _explosive, "IEDLandSmall_Remote_Mag", [configFile >> "ACE_Triggers" >> "Cellphone"]] call ace_explosives_fnc_addCellphoneIED };
+        [_isDetonator, "ACE_Cellphone" in (items player)]
+    };
+
     // what this client knows about an explosive. [code] -> [known, object exists here, in the speed dial]
     case "explosive": {
         _arguments params ["_code"];
