@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Project name="ACE">
+<Project name="zrn">
     <Package name="Compat_Crows_EW">
         <Key ID="STR_ZRN_Compat_Crows_EW_PhoneRange_Description">
             <English>Distance in meters up to which a transmitting phone can be detected with the spectrum device of Crows Electronic Warfare. 0 disables it.</English>

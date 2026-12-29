@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Project name="ZRN">
+<Project name="zrn">
     <Package name="Main">
         <Key ID="STR_zrn_main_author">
             <English>OverlordZorn</English>
