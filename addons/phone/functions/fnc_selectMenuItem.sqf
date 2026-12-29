@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_selectMenuItem
+ * call zrn_phone_fnc_selectMenuItem
  *
  * Public: No
  */

@@ -1,16 +1,15 @@
 // Multiplayer test mission. Works on a dedicated server, a hosted server and in the singleplayer preview.
-//   hemtt launch default mptest       (editor, singleplayer preview)
 //   .\tools\mptest-local.ps1          (dedicated server and two clients on this PC, unattended)
 //   .\tools\mptest-pack.ps1           (PBO for a dedicated server)
 //   .\tools\mptest-report.ps1 <RPTs>  (evaluates the tagged lines of the server and client RPTs)
 // Nothing of this mission ships in the mod.
 
-// CHANGE: names. mptest_logTag is the tag of the log lines, read by tools\mptest-report.ps1
-onLoadName = "MP test";
+// mptest_logTag is the tag of the log lines, read by tools\mptest-report.ps1
+onLoadName = "ACE Phone MP test";
 onLoadMission = "Open the map and look at your tasks.";
-briefingName = "MP test";
+briefingName = "ACE Phone MP test";
 author = "Zorn";
-mptest_logTag = "acex_MPTEST";
+mptest_logTag = "ZRN_MPTEST";
 
 enableDebugConsole = 1;
 
@@ -35,6 +34,12 @@ disabledAI = 1;
 joinUnassigned = 0;
 
 class CfgFunctions {
+    class autotest {
+        class wait {
+            file = "helpers";
+            class waitFor {};
+        };
+    };
     class mptest {
         // general part: tasks, checklist, log. Needs no mod. Don't change it per mod
         class framework {
@@ -52,16 +57,29 @@ class CfgFunctions {
             class taskText {};
             class test {};
         };
-        // CHANGE: the tests, checks and the scenario of your mod
+        // the tests, checks and the scenario of ACE Phone
         class core {
             file = "functions";
             class preInit { preInit = 1; };
             class runChecks {};
             class scenario {};
             class scenarioClient {};
-            class setFlag {};
-            class teleport {};
             class tests {};
         };
+    };
+};
+
+// Silent voice system: only writes down what ACE Phone tells it. Off until the test sets mptest_room and mptest_voice
+class ZRN_Phone_VoiceSystems {
+    class mptest_silent {
+        priority = 10;
+        condition = "missionNamespace getVariable ['mptest_voice', false]";
+        getRoom = "missionNamespace getVariable ['mptest_room', '']";
+        onStart = "mptest_links pushBack (['start'] + _this)";
+        onUpdate = "mptest_links pushBack (['update'] + _this)";
+        onStop = "mptest_links pushBack (['stop'] + _this)";
+        onServerStart = "mptest_serverLinks pushBack (['start'] + _this); !(missionNamespace getVariable ['mptest_noLine', false])";
+        onServerUpdate = "mptest_serverLinks pushBack (['update'] + _this)";
+        onServerStop = "mptest_serverLinks pushBack (['stop'] + _this)";
     };
 };

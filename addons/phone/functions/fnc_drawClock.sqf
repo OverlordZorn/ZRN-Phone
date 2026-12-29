@@ -10,7 +10,7 @@
  * Content of the display, see FUNC(updateDisplay) <ARRAY>
  *
  * Example:
- * [0] call ace_phone_fnc_drawClock
+ * [0] call zrn_phone_fnc_drawClock
  *
  * Public: No
  */

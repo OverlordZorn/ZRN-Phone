@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [_ctrlKey, 0, false] call ace_phone_fnc_onMouseDown
+ * [_ctrlKey, 0, false] call zrn_phone_fnc_onMouseDown
  *
  * Public: No
  */

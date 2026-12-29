@@ -10,7 +10,7 @@
  * Text <STRING>
  *
  * Example:
- * call ace_phone_fnc_getSnakeBest
+ * call zrn_phone_fnc_getSnakeBest
  *
  * Public: No
  */

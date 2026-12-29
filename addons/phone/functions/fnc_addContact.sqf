@@ -12,7 +12,7 @@
  * Number of phones that have the contact now <NUMBER>
  *
  * Example:
- * [player, "HQ", "555 0100"] call ace_phone_fnc_addContact
+ * [player, "HQ", "555 0100"] call zrn_phone_fnc_addContact
  *
  * Public: Yes
  */

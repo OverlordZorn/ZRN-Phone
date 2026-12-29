@@ -15,7 +15,7 @@
  * None
  *
  * Example:
- * [true, false, "ACE_Phone_1", 1] call ace_phone_fnc_playAlert
+ * [true, false, "ZRN_Phone_1", 1] call zrn_phone_fnc_playAlert
  *
  * Public: No
  */
@@ -55,7 +55,7 @@ if (_sound != "") then {
 };
 
 if (_isRingtone && {_sound == ""}) then {
-    private _config = configFile >> "ACE_Phone_Ringtones" >> _ringtone;
+    private _config = configFile >> "ZRN_Phone_Ringtones" >> _ringtone;
     _file = getText (_config >> "sound");
     _fileVolume = [_config >> "volume", "NUMBER", 1] call CBA_fnc_getConfigEntry;
 };
@@ -72,7 +72,7 @@ if (_preview) exitWith {
 
 // 3D sounds stay where they are created, a moving vehicle would leave them behind
 if (!isNull objectParent ACE_player) exitWith {
-    [QGVAR(playSound), _soundUI, (crew objectParent ACE_player) select {_x call EFUNC(common,isPlayer)}] call CBA_fnc_targetEvent;
+    [QGVAR(playSound), _soundUI, (crew objectParent ACE_player) select {_x call ACEFUNC(common,isPlayer)}] call CBA_fnc_targetEvent;
 };
 
 // Can be heard up to 10 m on the lowest and 90 m on the highest volume

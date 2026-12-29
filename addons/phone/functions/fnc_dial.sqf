@@ -13,7 +13,7 @@
  * None
  *
  * Example:
- * [player, "ACE_Phone_1", "5550123"] call ace_phone_fnc_dial
+ * [player, "ZRN_Phone_1", "5550123"] call zrn_phone_fnc_dial
  *
  * Public: No
  */
@@ -45,10 +45,10 @@ if (((GVAR(sims) get _caller) get "reception") <= 0) exitWith {
 if (
     !(_number in GVAR(sims)) &&
     {!(_number in GVAR(services))} &&
-    {_number in (missionNamespace getVariable [QEGVAR(explosives,cellphoneIEDs), createHashMap])}
+    {_number in (missionNamespace getVariable [QACEGVAR(explosives,cellphoneIEDs), createHashMap])}
 ) exitWith {
     // ACE Explosives keeps the numbers of explosives that are gone and can only handle one call at a time
-    private _isFailed = isNull ((EGVAR(explosives,cellphoneIEDs) get _number) select 0) || {_unit getVariable [QEGVAR(explosives,dialing), false]};
+    private _isFailed = isNull ((ACEGVAR(explosives,cellphoneIEDs) get _number) select 0) || {_unit getVariable [QACEGVAR(explosives,dialing), false]};
     [_caller, _number, [CALL_CONNECTED, CALL_FAILED] select _isFailed] call FUNC(addToLog);
     [QGVAR(callResult), [_unit, _device, _number, RESULT_EXPLOSIVE], _unit] call CBA_fnc_targetEvent;
 

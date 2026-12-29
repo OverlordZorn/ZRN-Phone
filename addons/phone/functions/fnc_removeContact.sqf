@@ -12,7 +12,7 @@
  * Number of phones that had the contact <NUMBER>
  *
  * Example:
- * [player, "555 0100"] call ace_phone_fnc_removeContact
+ * [player, "555 0100"] call zrn_phone_fnc_removeContact
  *
  * Public: Yes
  */

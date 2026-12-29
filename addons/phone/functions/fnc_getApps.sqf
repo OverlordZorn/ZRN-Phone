@@ -10,7 +10,7 @@
  * Class names <ARRAY>
  *
  * Example:
- * call ace_phone_fnc_getApps
+ * call zrn_phone_fnc_getApps
  *
  * Public: No
  */

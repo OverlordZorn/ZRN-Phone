@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_onUnload
+ * call zrn_phone_fnc_onUnload
  *
  * Public: No
  */

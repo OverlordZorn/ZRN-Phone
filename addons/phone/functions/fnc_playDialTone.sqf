@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_playDialTone
+ * call zrn_phone_fnc_playDialTone
  *
  * Public: No
  */
@@ -24,7 +24,7 @@ if (_volume > 1) then {
 
     // In vehicles only the crew can hear it
     private _listeners = [crew _vehicle, ACE_player nearEntities ["CAManBase", _range]] select (isNull _vehicle);
-    _listeners = (_listeners - [ACE_player]) select {_x call EFUNC(common,isPlayer)};
+    _listeners = (_listeners - [ACE_player]) select {_x call ACEFUNC(common,isPlayer)};
 
     if (_listeners isNotEqualTo []) then {
         [QGVAR(dialTone), [ACE_player, _volume, _range], _listeners] call CBA_fnc_targetEvent;
@@ -34,7 +34,7 @@ if (_volume > 1) then {
 GVAR(sound) = playSoundUI [QPATHTOF(data\sounds\dial_tone.wss), DIAL_TONE_VOLUME];
 
 [{
-    if (GVAR(state) != STATE_CALLING || {GVAR(sound) != _this}) exitWith {};
+    if (!(GVAR(state) in [STATE_CALLING, STATE_EXPLOSIVE]) || {GVAR(sound) != _this}) exitWith {};
 
     call FUNC(playDialTone);
 }, GVAR(sound), DIAL_TONE_INTERVAL] call CBA_fnc_waitAndExecute;

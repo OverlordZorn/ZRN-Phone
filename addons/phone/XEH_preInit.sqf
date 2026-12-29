@@ -27,7 +27,7 @@ GVAR(voiceOrder) = []; // Class names
 
         GVAR(voiceSystems) set [configName _config, _system];
         GVAR(voiceOrder) pushBackUnique configName _config;
-    } forEach ("true" configClasses (_x >> "ACE_Phone_VoiceSystems"));
+    } forEach ("true" configClasses (_x >> "ZRN_Phone_VoiceSystems"));
 } forEach [configFile, missionConfigFile];
 GVAR(voiceOrder) = [GVAR(voiceOrder), [], {(GVAR(voiceSystems) get _x) get "priority"}, "DESCEND"] call BIS_fnc_sortBy;
 
@@ -123,7 +123,7 @@ if (hasInterface) then {
 
             GVAR(apps) set [configName _config, _app];
             GVAR(appOrder) pushBackUnique configName _config;
-        } forEach ("true" configClasses (_x >> "ACE_Phone_Apps"));
+        } forEach ("true" configClasses (_x >> "ZRN_Phone_Apps"));
     } forEach [configFile, missionConfigFile];
 
     GVAR(alarms) = createHashMap; // Device class -> [day, minute] of the mission, see FUNC(getDate)
@@ -145,7 +145,7 @@ if (hasInterface) then {
 
     call FUNC(loadContacts);
 
-    GVAR(ringtones) = ("true" configClasses (configFile >> "ACE_Phone_Ringtones")) apply {configName _x};
+    GVAR(ringtones) = ("true" configClasses (configFile >> "ZRN_Phone_Ringtones")) apply {configName _x};
     (profileNamespace getVariable [QGVAR(alertSettings), []]) params [["_ringtone", "", [""]], ["_volume", 3, [0]]];
     GVAR(alertSettings) = [
         [GVAR(ringtones) select 0, _ringtone] select (_ringtone in GVAR(ringtones)),

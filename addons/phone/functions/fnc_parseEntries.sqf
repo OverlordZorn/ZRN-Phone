@@ -11,7 +11,7 @@
  * Entries [time of day or -1, name or number, is outgoing, rest of the line] <ARRAY>
  *
  * Example:
- * "22:30 | Boris | The truck leaves at 5" call ace_phone_fnc_parseEntries
+ * "22:30 | Boris | The truck leaves at 5" call zrn_phone_fnc_parseEntries
  *
  * Public: No
  */

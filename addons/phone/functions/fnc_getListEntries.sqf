@@ -10,7 +10,7 @@
  * Entries [title, number, setting, folder or application, second line, message ID, symbol (optional)] <ARRAY>
  *
  * Example:
- * call ace_phone_fnc_getListEntries
+ * call zrn_phone_fnc_getListEntries
  *
  * Public: No
  */
@@ -40,7 +40,7 @@ private _fnc_getCalls = {
 
 private _fnc_getExplosives = {
     // The phone keeps explosives after they are gone
-    private _explosives = missionNamespace getVariable [QEGVAR(explosives,cellphoneIEDs), createHashMap];
+    private _explosives = missionNamespace getVariable [QACEGVAR(explosives,cellphoneIEDs), createHashMap];
 
     (_explosiveNumbers apply {[_x select 0, _x select 1, (_x select 1) call FUNC(formatNumber), -1]}) select {
         private _number = _x select 1;
@@ -106,7 +106,7 @@ switch (GVAR(list)) do {
     };
     // The second entry is the value instead of a number
     case LIST_RINGTONES: {
-        GVAR(ringtones) apply {[getText (configFile >> "ACE_Phone_Ringtones" >> _x >> "displayName"), _x, "", -1]}
+        GVAR(ringtones) apply {[getText (configFile >> "ZRN_Phone_Ringtones" >> _x >> "displayName"), _x, "", -1]}
     };
     case LIST_VOLUMES: {
         private _entries = [];

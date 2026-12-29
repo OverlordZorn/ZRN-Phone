@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_storeExplosives
+ * call zrn_phone_fnc_storeExplosives
  *
  * Public: No
  */
@@ -25,7 +25,7 @@ private _known = [];
     _known append ((_y select 7) apply {_x select 1});
 } forEach GVAR(carried);
 
-private _new = ((ACE_player getVariable [QEGVAR(explosives,speedDial), []]) apply {
+private _new = ((ACE_player getVariable [QACEGVAR(explosives,speedDial), []]) apply {
     [_x select 0, (_x select 1) call FUNC(sanitizeNumber)]
 }) select {!((_x select 1) in _known)};
 

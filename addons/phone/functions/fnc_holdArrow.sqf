@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * ["up", 1] call ace_phone_fnc_holdArrow
+ * ["up", 1] call zrn_phone_fnc_holdArrow
  *
  * Public: No
  */

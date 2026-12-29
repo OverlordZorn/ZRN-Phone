@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 /*
  * Author: OverlordZorn
- * Changes how often a phone number that was registered with ace_phone_fnc_registerNumber can still be used.
+ * Changes how often a phone number that was registered with zrn_phone_fnc_registerNumber can still be used.
  * Must be called on the server, does nothing on clients.
  *
  * Arguments:
@@ -13,7 +13,7 @@
  * Number is registered <BOOL>
  *
  * Example:
- * ["5550123", 2, true] call ace_phone_fnc_setNumberUses
+ * ["5550123", 2, true] call zrn_phone_fnc_setNumberUses
  *
  * Public: Yes
  */

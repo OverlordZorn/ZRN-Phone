@@ -17,7 +17,7 @@
  * None
  *
  * Example:
- * [1, objNull, {[_this select 0, "HQ", "5550100"] call ace_phone_fnc_addContact}, [], true] call ace_phone_fnc_forEachPhone
+ * [1, objNull, {[_this select 0, "HQ", "5550100"] call zrn_phone_fnc_addContact}, [], true] call zrn_phone_fnc_forEachPhone
  *
  * Public: No
  */

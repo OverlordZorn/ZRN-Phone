@@ -10,7 +10,7 @@
  * Title, text and name of the left key, or an empty array <ARRAY>
  *
  * Example:
- * call ace_phone_fnc_getNotice
+ * call zrn_phone_fnc_getNotice
  *
  * Public: No
  */

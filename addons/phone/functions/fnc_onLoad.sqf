@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * [_display] call ace_phone_fnc_onLoad
+ * [_display] call zrn_phone_fnc_onLoad
  *
  * Public: No
  */

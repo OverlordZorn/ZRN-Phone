@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * ["ACE_Phone_1", 1] call ace_phone_fnc_stopRinging
+ * ["ZRN_Phone_1", 1] call zrn_phone_fnc_stopRinging
  *
  * Public: No
  */

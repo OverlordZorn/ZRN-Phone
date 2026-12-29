@@ -14,7 +14,7 @@
  * Is recipient <BOOL>
  *
  * Example:
- * [player, "12345678", 1, objNull] call ace_phone_fnc_isRecipient
+ * [player, "12345678", 1, objNull] call zrn_phone_fnc_isRecipient
  *
  * Public: No
  */

@@ -17,7 +17,7 @@
  * 3: Arguments <ANY> (default: [])
  * 4: Reacts to calls (0), messages (1) or both (2) <NUMBER> (default: 0)
  * 5: Text a message must have, upper and lower case don't matter. Empty for any text <STRING> (default: "")
- * 6: How often it can be used, -1 for unlimited. See ace_phone_fnc_setNumberUses <NUMBER> (default: -1)
+ * 6: How often it can be used, -1 for unlimited. See zrn_phone_fnc_setNumberUses <NUMBER> (default: -1)
  * 7: Seconds until it can be used again <NUMBER> (default: 0)
  * 8: Message the caller or sender gets as an answer, empty for none <STRING> (default: "")
  * 9: Sound the caller hears: class of CfgSounds, or file with its extension in the mission or an addon <STRING> (default: "")
@@ -27,7 +27,7 @@
  * Number was registered <BOOL>
  *
  * Example:
- * ["5550123", {(_this select 3) animateSource ["Door_1_sound_source", 1]}, {side (_this select 0) == west}, gate] call ace_phone_fnc_registerNumber
+ * ["5550123", {(_this select 3) animateSource ["Door_1_sound_source", 1]}, {side (_this select 0) == west}, gate] call zrn_phone_fnc_registerNumber
  *
  * Public: Yes
  */

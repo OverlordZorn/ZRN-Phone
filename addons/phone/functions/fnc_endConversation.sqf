@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [1, true] call ace_phone_fnc_endConversation
+ * [1, true] call zrn_phone_fnc_endConversation
  *
  * Public: No
  */

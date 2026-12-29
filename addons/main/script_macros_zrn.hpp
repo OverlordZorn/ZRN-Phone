@@ -130,3 +130,10 @@
 // UI IDCs/IDDs - example: IDC(listbox) -> PREFIX_idc_COMPONENT_listbox
 #define IDC(VAR) DOUBLES(TRIPLES(PREFIX,idc,COMPONENT),VAR)
 #define IDD(VAR) DOUBLES(TRIPLES(PREFIX,idd,COMPONENT),VAR)
+
+// ACE3
+#define ACEFUNC(var1,var2) TRIPLES(DOUBLES(ace,var1),fnc,var2)
+#define ACEGVAR(var1,var2) TRIPLES(ace,var1,var2)
+#define QACEGVAR(var1,var2) QUOTE(ACEGVAR(var1,var2))
+#define QACEPATHTOEF(var1,var2) QUOTE(\z\ace\addons\var1\var2)
+#define LACELSTRING(var1,var2) (localize QUOTE(TRIPLES(STR,DOUBLES(ACE,var1),var2)))

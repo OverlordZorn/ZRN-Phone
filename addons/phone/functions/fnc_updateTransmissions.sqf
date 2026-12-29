@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_updateTransmissions
+ * call zrn_phone_fnc_updateTransmissions
  *
  * Public: No
  */
@@ -38,7 +38,7 @@ private _calling = keys GVAR(conversations);
 {
     _y params ["_unit", "_time"];
 
-    if (_time > CBA_missionTime || {_unit getVariable [QEGVAR(explosives,dialing), false]}) then {
+    if (_time > CBA_missionTime || {_unit getVariable [QACEGVAR(explosives,dialing), false]}) then {
         _calling pushBack _x;
     } else {
         GVAR(explosiveCalls) deleteAt _x;

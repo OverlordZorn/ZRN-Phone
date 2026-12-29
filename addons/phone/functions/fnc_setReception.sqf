@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 /*
  * Author: OverlordZorn
- * Sets the highest reception of one or more phones, it can be lower in areas of ace_phone_fnc_addReceptionArea. Must be called on the server.
+ * Sets the highest reception of one or more phones, it can be lower in areas of zrn_phone_fnc_addReceptionArea. Must be called on the server.
  * Phones without reception can't call, be called or send messages, and get messages later.
  *
  * Arguments:
@@ -12,7 +12,7 @@
  * Number of phones that have been changed <NUMBER>
  *
  * Example:
- * [player, 2] call ace_phone_fnc_setReception
+ * [player, 2] call zrn_phone_fnc_setReception
  *
  * Public: Yes
  */

@@ -11,7 +11,7 @@
  * Number of phones that have been switched <NUMBER>
  *
  * Example:
- * [player, false] call ace_phone_fnc_setPower
+ * [player, false] call zrn_phone_fnc_setPower
  *
  * Public: Yes
  */

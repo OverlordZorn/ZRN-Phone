@@ -15,7 +15,7 @@
  * Code will be executed <BOOL>
  *
  * Example:
- * [player, "12345678", "5550123"] call ace_phone_fnc_triggerNumber
+ * [player, "12345678", "5550123"] call zrn_phone_fnc_triggerNumber
  *
  * Public: No
  */

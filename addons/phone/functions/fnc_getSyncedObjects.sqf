@@ -10,7 +10,7 @@
  * Objects <ARRAY>
  *
  * Example:
- * LOGIC call ace_phone_fnc_getSyncedObjects
+ * LOGIC call zrn_phone_fnc_getSyncedObjects
  *
  * Public: No
  */

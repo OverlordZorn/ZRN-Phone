@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_updateDisplay
+ * call zrn_phone_fnc_updateDisplay
  *
  * Public: No
  */
@@ -191,7 +191,7 @@ switch ([GVAR(state), SCREEN_NOTICE] select (_notice isNotEqualTo [])) do {
         _rows = GVAR(entries) apply {_x select 0};
         _detail = switch ((GVAR(entries) select GVAR(index)) select 1) do {
             case LIST_RINGTONES: {
-                getText (configFile >> "ACE_Phone_Ringtones" >> _ringtone >> "displayName")
+                getText (configFile >> "ZRN_Phone_Ringtones" >> _ringtone >> "displayName")
             };
             case LIST_VOLUMES: {
                 switch (_volume) do {

@@ -10,7 +10,7 @@
  * Actions <ARRAY>
  *
  * Example:
- * player call ace_phone_fnc_addPhoneActions
+ * player call zrn_phone_fnc_addPhoneActions
  *
  * Public: No
  */
@@ -31,7 +31,7 @@ private _fnc_getPowerAction = {
             {true},
             {},
             [_this, _isOn]
-        ] call EFUNC(interact_menu,createAction),
+        ] call ACEFUNC(interact_menu,createAction),
         [],
         _unit
     ]
@@ -44,12 +44,12 @@ _phones apply {
         [
             _x,
             PHONE_TITLE((GVAR(carried) get _x) select 0),
-            QPATHTOEF(explosives,Data\UI\Cellphone_UI.paa),
+            QACEPATHTOEF(explosives,Data\UI\Cellphone_UI.paa),
             {[_this select 2] call FUNC(openPhone)},
             {true},
             {},
             _x
-        ] call EFUNC(interact_menu,createAction),
+        ] call ACEFUNC(interact_menu,createAction),
         [_x call _fnc_getPowerAction],
         _unit
     ]

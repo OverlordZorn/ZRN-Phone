@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * ["5"] call ace_phone_fnc_playKeySound
+ * ["5"] call zrn_phone_fnc_playKeySound
  *
  * Public: No
  */

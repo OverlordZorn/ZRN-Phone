@@ -13,7 +13,7 @@
  * Class name, empty if they can't talk to each other <STRING>
  *
  * Example:
- * [player, otherPlayer] call ace_phone_fnc_getVoiceSystem
+ * [player, otherPlayer] call zrn_phone_fnc_getVoiceSystem
  *
  * Public: No
  */

@@ -19,7 +19,7 @@
  * None
  *
  * Example:
- * [player, "ACE_Phone", "ACE_Phone_1", "12345678", [], [], [], true, true, 5] call ace_phone_fnc_handleDeviceReady
+ * [player, "ZRN_Phone", "ZRN_Phone_1", "12345678", [], [], [], true, true, 5] call zrn_phone_fnc_handleDeviceReady
  *
  * Public: No
  */

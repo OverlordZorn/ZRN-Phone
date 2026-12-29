@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * player call ace_phone_fnc_handleLoadout
+ * player call zrn_phone_fnc_handleLoadout
  *
  * Public: No
  */

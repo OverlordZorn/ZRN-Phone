@@ -1,179 +1,1015 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Project name="Test mission">
+<Project name="ACE Phone test">
     <Package name="mptest">
-        <!-- the framework's own texts: keep every key -->
         <Key ID="STR_mptest_ui_subject">
-            <English>MP test: tasks</English>
-            <German>MP-Test: Aufgaben</German>
+            <Original>Telefon: Aufgaben</Original>
+            <English>Telefon: Aufgaben</English>
+            <German>Telefon: Aufgaben</German>
         </Key>
         <Key ID="STR_mptest_ui_why">
-            <English>Why</English>
+            <Original>Warum</Original>
+            <English>Warum</English>
             <German>Warum</German>
         </Key>
         <Key ID="STR_mptest_ui_who">
-            <English>Who is needed</English>
+            <Original>Wer wird gebraucht</Original>
+            <English>Wer wird gebraucht</English>
             <German>Wer wird gebraucht</German>
         </Key>
         <Key ID="STR_mptest_ui_steps">
-            <English>What to do</English>
+            <Original>Was zu tun ist</Original>
+            <English>Was zu tun ist</English>
             <German>Was zu tun ist</German>
         </Key>
         <Key ID="STR_mptest_ui_detected">
-            <English>Steps with a box are ticked off by the game.</English>
+            <Original>Schritte mit Kästchen hakt das Spiel selbst ab.</Original>
+            <English>Schritte mit Kästchen hakt das Spiel selbst ab.</English>
             <German>Schritte mit Kästchen hakt das Spiel selbst ab.</German>
         </Key>
         <Key ID="STR_mptest_ui_expected">
-            <English>What should happen</English>
+            <Original>Was passieren soll</Original>
+            <English>Was passieren soll</English>
             <German>Was passieren soll</German>
         </Key>
         <Key ID="STR_mptest_ui_go">
-            <English>Take me there</English>
-            <German>Dorthin teleportieren</German>
+            <Original>Starten</Original>
+            <English>Starten</English>
+            <German>Starten</German>
         </Key>
         <Key ID="STR_mptest_ui_ask">
-            <English>Did it work?</English>
+            <Original>Hat es funktioniert?</Original>
+            <English>Hat es funktioniert?</English>
             <German>Hat es funktioniert?</German>
         </Key>
         <Key ID="STR_mptest_ui_askAuto">
-            <English>The game decides this one. Is something wrong anyway?</English>
+            <Original>Das entscheidet das Spiel. Stimmt trotzdem etwas nicht?</Original>
+            <English>Das entscheidet das Spiel. Stimmt trotzdem etwas nicht?</English>
             <German>Das entscheidet das Spiel. Stimmt trotzdem etwas nicht?</German>
         </Key>
         <Key ID="STR_mptest_ui_works">
-            <English>Works</English>
+            <Original>Funktioniert</Original>
+            <English>Funktioniert</English>
             <German>Funktioniert</German>
         </Key>
         <Key ID="STR_mptest_ui_broken">
-            <English>Doesn't work</English>
+            <Original>Funktioniert nicht</Original>
+            <English>Funktioniert nicht</English>
             <German>Funktioniert nicht</German>
         </Key>
         <Key ID="STR_mptest_ui_skip">
-            <English>Skip</English>
+            <Original>Überspringen</Original>
+            <English>Überspringen</English>
             <German>Überspringen</German>
         </Key>
         <Key ID="STR_mptest_ui_note">
-            <English>Add a note</English>
+            <Original>Notiz schreiben</Original>
+            <English>Notiz schreiben</English>
             <German>Notiz schreiben</German>
         </Key>
         <Key ID="STR_mptest_ui_answers">
-            <English>Answers so far</English>
+            <Original>Bisherige Antworten</Original>
+            <English>Bisherige Antworten</English>
             <German>Bisherige Antworten</German>
         </Key>
         <Key ID="STR_mptest_ui_nobody">
-            <English>Nobody has answered yet.</English>
+            <Original>Noch niemand hat geantwortet.</Original>
+            <English>Noch niemand hat geantwortet.</English>
             <German>Noch niemand hat geantwortet.</German>
         </Key>
         <Key ID="STR_mptest_ui_groupText">
-            <English>Open one of the tasks below. Any order is fine.</English>
+            <Original>Öffne eine der Aufgaben darunter. Die Reihenfolge ist egal.</Original>
+            <English>Öffne eine der Aufgaben darunter. Die Reihenfolge ist egal.</English>
             <German>Öffne eine der Aufgaben darunter. Die Reihenfolge ist egal.</German>
         </Key>
         <Key ID="STR_mptest_ui_overview">
-            <English>How it works</English>
+            <Original>So geht es</Original>
+            <English>So geht es</English>
             <German>So geht es</German>
         </Key>
         <Key ID="STR_mptest_ui_overviewText">
-            <English>Open the tasks in the map. Each one says what to do, with whom, and what should happen. Click your answer at the end of the text. You can do the tasks in any order.</English>
+            <Original>Öffne auf der Karte die Aufgaben. In jeder steht, was zu tun ist, mit wem, und was passieren soll. Klicke am Ende des Textes auf deine Antwort. Die Reihenfolge ist egal.</Original>
+            <English>Öffne auf der Karte die Aufgaben. In jeder steht, was zu tun ist, mit wem, und was passieren soll. Klicke am Ende des Textes auf deine Antwort. Die Reihenfolge ist egal.</English>
             <German>Öffne auf der Karte die Aufgaben. In jeder steht, was zu tun ist, mit wem, und was passieren soll. Klicke am Ende des Textes auf deine Antwort. Die Reihenfolge ist egal.</German>
         </Key>
         <Key ID="STR_mptest_ui_openChecklist">
-            <English>Open the checklist</English>
+            <Original>Checkliste öffnen</Original>
+            <English>Checkliste öffnen</English>
             <German>Checkliste öffnen</German>
         </Key>
         <Key ID="STR_mptest_ui_checks">
-            <English>Run the checks (me and the server)</English>
+            <Original>Checks jetzt (ich + Server)</Original>
+            <English>Checks jetzt (ich + Server)</English>
             <German>Checks jetzt (ich + Server)</German>
         </Key>
         <Key ID="STR_mptest_ui_checksAll">
-            <English>Run the checks (everyone)</English>
+            <Original>Checks jetzt (alle Maschinen)</Original>
+            <English>Checks jetzt (alle Maschinen)</English>
             <German>Checks jetzt (alle Maschinen)</German>
         </Key>
         <Key ID="STR_mptest_ui_die">
-            <English>Test: die and respawn</English>
+            <Original>Test: sterben (Respawn)</Original>
+            <English>Test: sterben (Respawn)</English>
             <German>Test: sterben (Respawn)</German>
         </Key>
         <Key ID="STR_mptest_ui_checklist">
-            <English>MP test checklist</English>
-            <German>MP-Test Checkliste</German>
+            <Original>Checkliste</Original>
+            <English>Checkliste</English>
+            <German>Checkliste</German>
         </Key>
         <Key ID="STR_mptest_ui_noteLabel">
-            <English>Note:</English>
+            <Original>Notiz:</Original>
+            <English>Notiz:</English>
             <German>Notiz:</German>
         </Key>
         <Key ID="STR_mptest_ui_close">
-            <English>Close</English>
+            <Original>Schließen</Original>
+            <English>Schließen</English>
             <German>Schließen</German>
         </Key>
-        <Key ID="STR_mptest_ui_ready">
-            <English>Ready: %1. The steps and your answer are in the map, under Tasks.</English>
-            <German>Bereit: %1. Die Schritte und deine Antwort stehen auf der Karte unter Aufgaben.</German>
-        </Key>
         <Key ID="STR_mptest_ui_yourMark">
-            <English>Your answer:</English>
+            <Original>Deine Antwort:</Original>
+            <English>Deine Antwort:</English>
             <German>Deine Antwort:</German>
         </Key>
-        <!-- your tasks: STR_mptest_group_<name>, STR_mptest_go_<place>, STR_mptest_<id>_... -->
-        <Key ID="STR_mptest_group_example">
-            <English>Example</English>
-            <German>Beispiel</German>
+        <Key ID="STR_mptest_ui_askTones">
+            <Original>Passen die Töne zu dem, was das Telefon zeigt?</Original>
+            <English>Passen die Töne zu dem, was das Telefon zeigt?</English>
+            <German>Passen die Töne zu dem, was das Telefon zeigt?</German>
         </Key>
-        <Key ID="STR_mptest_go_setup">
-            <English>Set up and take me there</English>
-            <German>Aufbauen und dorthin teleportieren</German>
+        <Key ID="STR_mptest_group_clicks">
+            <Original>Tippen</Original>
+            <English>Tippen</English>
+            <German>Tippen</German>
         </Key>
-        <Key ID="STR_mptest_go_back">
-            <English>Back to the start</English>
-            <German>Zurück zum Start</German>
+        <Key ID="STR_mptest_group_tones">
+            <Original>Töne und Anrufe</Original>
+            <English>Töne und Anrufe</English>
+            <German>Töne und Anrufe</German>
         </Key>
-        <Key ID="STR_mptest_X01_title">
-            <English>Walk to the flag</English>
-            <German>Zur Flagge gehen</German>
+        <Key ID="STR_mptest_group_messages">
+            <Original>Nachrichten und Tippen</Original>
+            <English>Nachrichten und Tippen</English>
+            <German>Nachrichten und Tippen</German>
         </Key>
-        <Key ID="STR_mptest_X01_why">
-            <English>Shows a task that the game ticks off by itself.</English>
-            <German>Zeigt eine Aufgabe, die das Spiel selbst abhakt.</German>
+        <Key ID="STR_mptest_group_contacts">
+            <Original>Kontakte</Original>
+            <English>Kontakte</English>
+            <German>Kontakte</German>
         </Key>
-        <Key ID="STR_mptest_X01_who">
-            <English>You</English>
-            <German>Du</German>
+        <Key ID="STR_mptest_group_look">
+            <Original>Gesamteindruck</Original>
+            <English>Gesamteindruck</English>
+            <German>Gesamteindruck</German>
         </Key>
-        <Key ID="STR_mptest_X01_1">
-            <English>Click 'Set up and take me there' below. The same link starts the task over.</English>
-            <German>Klicke unten auf 'Aufbauen und dorthin teleportieren'. Derselbe Link startet die Aufgabe neu.</German>
+        <Key ID="STR_mptest_T40_title">
+            <Original>Schnell mit der Maus tippen</Original>
+            <English>Schnell mit der Maus tippen</English>
+            <German>Schnell mit der Maus tippen</German>
         </Key>
-        <Key ID="STR_mptest_X01_2">
-            <English>Walk to the flag, closer than 5 m.</English>
-            <German>Geh zur Flagge, näher als 5 m.</German>
+        <Key ID="STR_mptest_T40_expected">
+            <Original>Jeder Klick zählt genau einmal, egal wie schnell du klickst.</Original>
+            <English>Jeder Klick zählt genau einmal, egal wie schnell du klickst.</English>
+            <German>Jeder Klick zählt genau einmal, egal wie schnell du klickst.</German>
         </Key>
-        <Key ID="STR_mptest_X01_expected">
-            <English>The task is completed.</English>
-            <German>Die Aufgabe ist erledigt.</German>
+        <Key ID="STR_mptest_T40_why">
+            <Original>Beim letzten Mal ging jeder zweite schnelle Klick verloren.</Original>
+            <English>Beim letzten Mal ging jeder zweite schnelle Klick verloren.</English>
+            <German>Beim letzten Mal ging jeder zweite schnelle Klick verloren.</German>
         </Key>
-        <Key ID="STR_mptest_X02_title">
-            <English>Look at the flag</English>
-            <German>Die Flagge ansehen</German>
+        <Key ID="STR_mptest_T40_1">
+            <Original>Öffne das Telefon (Pos1) und klicke mehrmals sehr schnell auf dieselbe Zifferntaste.</Original>
+            <English>Öffne das Telefon (Pos1) und klicke mehrmals sehr schnell auf dieselbe Zifferntaste.</English>
+            <German>Öffne das Telefon (Pos1) und klicke mehrmals sehr schnell auf dieselbe Zifferntaste.</German>
         </Key>
-        <Key ID="STR_mptest_X02_why">
-            <English>Shows a task that only you can judge.</English>
-            <German>Zeigt eine Aufgabe, die nur du beurteilen kannst.</German>
+        <Key ID="STR_mptest_T40_2">
+            <Original>Geh im Menü auf Nachrichten (Messages), dann auf Schreiben (Write message) und schreib mit der Maus ein Wort, bei dem du Tasten doppelt oder dreifach drücken musst, zum Beispiel "hallo".</Original>
+            <English>Geh im Menü auf Nachrichten (Messages), dann auf Schreiben (Write message) und schreib mit der Maus ein Wort, bei dem du Tasten doppelt oder dreifach drücken musst, zum Beispiel "hallo".</English>
+            <German>Geh im Menü auf Nachrichten (Messages), dann auf Schreiben (Write message) und schreib mit der Maus ein Wort, bei dem du Tasten doppelt oder dreifach drücken musst, zum Beispiel "hallo".</German>
         </Key>
-        <Key ID="STR_mptest_X02_who">
-            <English>You</English>
-            <German>Du</German>
+        <Key ID="STR_mptest_T40_fits">
+            <Original>Alles passt</Original>
+            <English>Alles passt</English>
+            <German>Alles passt</German>
         </Key>
-        <Key ID="STR_mptest_X02_1">
-            <English>Click 'Set up and take me there' below. The same link starts the task over.</English>
-            <German>Klicke unten auf 'Aufbauen und dorthin teleportieren'. Derselbe Link startet die Aufgabe neu.</German>
+        <Key ID="STR_mptest_T40_lost">
+            <Original>Klicks gehen verloren</Original>
+            <English>Klicks gehen verloren</English>
+            <German>Klicks gehen verloren</German>
         </Key>
-        <Key ID="STR_mptest_X02_2">
-            <English>Look at the flag.</English>
-            <German>Sieh dir die Flagge an.</German>
+        <Key ID="STR_mptest_T40_twice">
+            <Original>Klicks zählen doppelt</Original>
+            <English>Klicks zählen doppelt</English>
+            <German>Klicks zählen doppelt</German>
         </Key>
-        <Key ID="STR_mptest_X02_expected">
-            <English>The flag is white and at the top of its pole.</English>
-            <German>Die Flagge ist weiß und hängt oben am Mast.</German>
+        <Key ID="STR_mptest_T41_title">
+            <Original>Menüs mit drei Zeilen</Original>
+            <English>Menüs mit drei Zeilen</English>
+            <German>Menüs mit drei Zeilen</German>
         </Key>
-        <Key ID="STR_mptest_X02_question">
-            <English>Does it look right?</English>
-            <German>Sieht sie richtig aus?</German>
+        <Key ID="STR_mptest_T41_expected">
+            <Original>Die Auswahl ist sofort zu erkennen und alles ist gut lesbar.</Original>
+            <English>Die Auswahl ist sofort zu erkennen und alles ist gut lesbar.</English>
+            <German>Die Auswahl ist sofort zu erkennen und alles ist gut lesbar.</German>
+        </Key>
+        <Key ID="STR_mptest_T41_why">
+            <Original>Dein Vorschlag: Die ausgewählte Zeile ist hell auf dunkel.</Original>
+            <English>Dein Vorschlag: Die ausgewählte Zeile ist hell auf dunkel.</English>
+            <German>Dein Vorschlag: Die ausgewählte Zeile ist hell auf dunkel.</German>
+        </Key>
+        <Key ID="STR_mptest_T41_1">
+            <Original>Geh durch das Menü und durch Kontakte, Anrufe und Nachrichten.</Original>
+            <English>Geh durch das Menü und durch Kontakte, Anrufe und Nachrichten.</English>
+            <German>Geh durch das Menü und durch Kontakte, Anrufe und Nachrichten.</German>
+        </Key>
+        <Key ID="STR_mptest_T41_2">
+            <Original>Achte auch auf die kleine Zeile darunter, dort stehen Nummer, Uhrzeit oder Einstellung.</Original>
+            <English>Achte auch auf die kleine Zeile darunter, dort stehen Nummer, Uhrzeit oder Einstellung.</English>
+            <German>Achte auch auf die kleine Zeile darunter, dort stehen Nummer, Uhrzeit oder Einstellung.</German>
+        </Key>
+        <Key ID="STR_mptest_T42_title">
+            <Original>Kurzer Ton: drei Varianten</Original>
+            <English>Kurzer Ton: drei Varianten</English>
+            <German>Kurzer Ton: drei Varianten</German>
+        </Key>
+        <Key ID="STR_mptest_T42_expected">
+            <Original>Wähle die beste Variante. Passt keine, schreib in die Notiz, was dich stört.</Original>
+            <English>Wähle die beste Variante. Passt keine, schreib in die Notiz, was dich stört.</English>
+            <German>Wähle die beste Variante. Passt keine, schreib in die Notiz, was dich stört.</German>
+        </Key>
+        <Key ID="STR_mptest_T42_why">
+            <Original>Er klingt bei Nachrichten und nach verpassten Anrufen. A ist gerade eingebaut.</Original>
+            <English>Er klingt bei Nachrichten und nach verpassten Anrufen. A ist gerade eingebaut.</English>
+            <German>Er klingt bei Nachrichten und nach verpassten Anrufen. A ist gerade eingebaut.</German>
+        </Key>
+        <Key ID="STR_mptest_T42_1">
+            <Original>Klicke unten nacheinander auf A, B und C.</Original>
+            <English>Klicke unten nacheinander auf A, B und C.</English>
+            <German>Klicke unten nacheinander auf A, B und C.</German>
+        </Key>
+        <Key ID="STR_mptest_T42_2">
+            <Original>Klicke danach auf den letzten Link, dann hörst du A so, wie er im Spiel klingt.</Original>
+            <English>Klicke danach auf den letzten Link, dann hörst du A so, wie er im Spiel klingt.</English>
+            <German>Klicke danach auf den letzten Link, dann hörst du A so, wie er im Spiel klingt.</German>
+        </Key>
+        <Key ID="STR_mptest_T42_a">
+            <Original>A</Original>
+            <English>A</English>
+            <German>A</German>
+        </Key>
+        <Key ID="STR_mptest_T42_b">
+            <Original>B</Original>
+            <English>B</English>
+            <German>B</German>
+        </Key>
+        <Key ID="STR_mptest_T42_c">
+            <Original>C</Original>
+            <English>C</English>
+            <German>C</German>
+        </Key>
+        <Key ID="STR_mptest_T42_none">
+            <Original>Keine passt</Original>
+            <English>Keine passt</English>
+            <German>Keine passt</German>
+        </Key>
+        <Key ID="STR_mptest_T42_link1">
+            <Original>A: hoch und tief im Wechsel, wie bei alten Handys</Original>
+            <English>A: hoch und tief im Wechsel, wie bei alten Handys</English>
+            <German>A: hoch und tief im Wechsel, wie bei alten Handys</German>
+        </Key>
+        <Key ID="STR_mptest_T42_link2">
+            <Original>B: zweimal zwei gleiche Töne, tiefer als bisher</Original>
+            <English>B: zweimal zwei gleiche Töne, tiefer als bisher</English>
+            <German>B: zweimal zwei gleiche Töne, tiefer als bisher</German>
+        </Key>
+        <Key ID="STR_mptest_T42_link3">
+            <Original>C: zwei Töne nach oben</Original>
+            <English>C: zwei Töne nach oben</English>
+            <German>C: zwei Töne nach oben</German>
+        </Key>
+        <Key ID="STR_mptest_T42_link4">
+            <Original>Anna soll schreiben</Original>
+            <English>Anna soll schreiben</English>
+            <German>Anna soll schreiben</German>
+        </Key>
+        <Key ID="STR_mptest_T43_title">
+            <Original>Anruf angenommen: drei Varianten</Original>
+            <English>Anruf angenommen: drei Varianten</English>
+            <German>Anruf angenommen: drei Varianten</German>
+        </Key>
+        <Key ID="STR_mptest_T43_expected">
+            <Original>Wähle die beste Variante.</Original>
+            <English>Wähle die beste Variante.</English>
+            <German>Wähle die beste Variante.</German>
+        </Key>
+        <Key ID="STR_mptest_T43_why">
+            <Original>A ist gerade eingebaut.</Original>
+            <English>A ist gerade eingebaut.</English>
+            <German>A ist gerade eingebaut.</German>
+        </Key>
+        <Key ID="STR_mptest_T43_1">
+            <Original>Klicke unten nacheinander auf A, B und C.</Original>
+            <English>Klicke unten nacheinander auf A, B und C.</English>
+            <German>Klicke unten nacheinander auf A, B und C.</German>
+        </Key>
+        <Key ID="STR_mptest_T43_2">
+            <Original>Ruf danach das Tor an: 555 0101.</Original>
+            <English>Ruf danach das Tor an: 555 0101.</English>
+            <German>Ruf danach das Tor an: 555 0101.</German>
+        </Key>
+        <Key ID="STR_mptest_T43_a">
+            <Original>A</Original>
+            <English>A</English>
+            <German>A</German>
+        </Key>
+        <Key ID="STR_mptest_T43_b">
+            <Original>B</Original>
+            <English>B</English>
+            <German>B</German>
+        </Key>
+        <Key ID="STR_mptest_T43_c">
+            <Original>C</Original>
+            <English>C</English>
+            <German>C</German>
+        </Key>
+        <Key ID="STR_mptest_T43_none">
+            <Original>Keine passt</Original>
+            <English>Keine passt</English>
+            <German>Keine passt</German>
+        </Key>
+        <Key ID="STR_mptest_T43_link1">
+            <Original>A: Abheben mit leisem Rauschen in der Leitung</Original>
+            <English>A: Abheben mit leisem Rauschen in der Leitung</English>
+            <German>A: Abheben mit leisem Rauschen in der Leitung</German>
+        </Key>
+        <Key ID="STR_mptest_T43_link2">
+            <Original>B: nur das Abheben</Original>
+            <English>B: nur das Abheben</English>
+            <German>B: nur das Abheben</German>
+        </Key>
+        <Key ID="STR_mptest_T43_link3">
+            <Original>C: ein kurzer ruhiger Ton</Original>
+            <English>C: ein kurzer ruhiger Ton</English>
+            <German>C: ein kurzer ruhiger Ton</German>
+        </Key>
+        <Key ID="STR_mptest_T44_title">
+            <Original>Menü- und Pfeiltasten: drei Varianten</Original>
+            <English>Menü- und Pfeiltasten: drei Varianten</English>
+            <German>Menü- und Pfeiltasten: drei Varianten</German>
+        </Key>
+        <Key ID="STR_mptest_T44_expected">
+            <Original>Wähle die beste Variante.</Original>
+            <English>Wähle die beste Variante.</English>
+            <German>Wähle die beste Variante.</German>
+        </Key>
+        <Key ID="STR_mptest_T44_why">
+            <Original>A ist gerade eingebaut.</Original>
+            <English>A ist gerade eingebaut.</English>
+            <German>A ist gerade eingebaut.</German>
+        </Key>
+        <Key ID="STR_mptest_T44_1">
+            <Original>Klicke unten nacheinander auf A, B und C.</Original>
+            <English>Klicke unten nacheinander auf A, B und C.</English>
+            <German>Klicke unten nacheinander auf A, B und C.</German>
+        </Key>
+        <Key ID="STR_mptest_T44_2">
+            <Original>Drücke danach im Telefon die beiden Tasten unter dem Display und die Pfeile, auch im Wechsel mit Ziffern.</Original>
+            <English>Drücke danach im Telefon die beiden Tasten unter dem Display und die Pfeile, auch im Wechsel mit Ziffern.</English>
+            <German>Drücke danach im Telefon die beiden Tasten unter dem Display und die Pfeile, auch im Wechsel mit Ziffern.</German>
+        </Key>
+        <Key ID="STR_mptest_T44_a">
+            <Original>A</Original>
+            <English>A</English>
+            <German>A</German>
+        </Key>
+        <Key ID="STR_mptest_T44_b">
+            <Original>B</Original>
+            <English>B</English>
+            <German>B</German>
+        </Key>
+        <Key ID="STR_mptest_T44_c">
+            <Original>C</Original>
+            <English>C</English>
+            <German>C</German>
+        </Key>
+        <Key ID="STR_mptest_T44_none">
+            <Original>Keine passt</Original>
+            <English>Keine passt</English>
+            <German>Keine passt</German>
+        </Key>
+        <Key ID="STR_mptest_T44_link1">
+            <Original>A: kurzer tiefer Piep</Original>
+            <English>A: kurzer tiefer Piep</English>
+            <German>A: kurzer tiefer Piep</German>
+        </Key>
+        <Key ID="STR_mptest_T44_link2">
+            <Original>B: leises Ticken</Original>
+            <English>B: leises Ticken</English>
+            <German>B: leises Ticken</German>
+        </Key>
+        <Key ID="STR_mptest_T44_link3">
+            <Original>C: weicher Doppelton, ähnlich wie die Ziffern</Original>
+            <English>C: weicher Doppelton, ähnlich wie die Ziffern</English>
+            <German>C: weicher Doppelton, ähnlich wie die Ziffern</German>
+        </Key>
+        <Key ID="STR_mptest_T45_title">
+            <Original>Pause beim Anrufen</Original>
+            <English>Pause beim Anrufen</English>
+            <German>Pause beim Anrufen</German>
+        </Key>
+        <Key ID="STR_mptest_T45_expected">
+            <Original>Zwei Töne, dann Besetzt (Busy). Die Pause dazwischen fühlt sich richtig an.</Original>
+            <English>Zwei Töne, dann Besetzt (Busy). Die Pause dazwischen fühlt sich richtig an.</English>
+            <German>Zwei Töne, dann Besetzt (Busy). Die Pause dazwischen fühlt sich richtig an.</German>
+        </Key>
+        <Key ID="STR_mptest_T45_why">
+            <Original>Die Pause ist jetzt 2,5 statt 3 Sekunden lang.</Original>
+            <English>Die Pause ist jetzt 2,5 statt 3 Sekunden lang.</English>
+            <German>Die Pause ist jetzt 2,5 statt 3 Sekunden lang.</German>
+        </Key>
+        <Key ID="STR_mptest_T45_1">
+            <Original>Ruf Anna an und warte, bis der Anruf von selbst endet.</Original>
+            <English>Ruf Anna an und warte, bis der Anruf von selbst endet.</English>
+            <German>Ruf Anna an und warte, bis der Anruf von selbst endet.</German>
+        </Key>
+        <Key ID="STR_mptest_T45_fits">
+            <Original>Passt</Original>
+            <English>Passt</English>
+            <German>Passt</German>
+        </Key>
+        <Key ID="STR_mptest_T45_long">
+            <Original>Noch zu lang</Original>
+            <English>Noch zu lang</English>
+            <German>Noch zu lang</German>
+        </Key>
+        <Key ID="STR_mptest_T45_short">
+            <Original>Jetzt zu kurz</Original>
+            <English>Jetzt zu kurz</English>
+            <German>Jetzt zu kurz</German>
+        </Key>
+        <Key ID="STR_mptest_T46_title">
+            <Original>Klingelton Ring Ring mit Pause</Original>
+            <English>Klingelton Ring Ring mit Pause</English>
+            <German>Klingelton Ring Ring mit Pause</German>
+        </Key>
+        <Key ID="STR_mptest_T46_expected">
+            <Original>Es klingelt dreimal mit gut einer Sekunde Pause dazwischen. Danach folgt der kurze Ton.</Original>
+            <English>Es klingelt dreimal mit gut einer Sekunde Pause dazwischen. Danach folgt der kurze Ton.</English>
+            <German>Es klingelt dreimal mit gut einer Sekunde Pause dazwischen. Danach folgt der kurze Ton.</German>
+        </Key>
+        <Key ID="STR_mptest_T46_1">
+            <Original>Wähl im Menü unter Klingelton (Ringtone) den ersten aus, Ring Ring.</Original>
+            <English>Wähl im Menü unter Klingelton (Ringtone) den ersten aus, Ring Ring.</English>
+            <German>Wähl im Menü unter Klingelton (Ringtone) den ersten aus, Ring Ring.</German>
+        </Key>
+        <Key ID="STR_mptest_T46_2">
+            <Original>Klicke unten auf den Link und lass es klingeln, bis es aufhört.</Original>
+            <English>Klicke unten auf den Link und lass es klingeln, bis es aufhört.</English>
+            <German>Klicke unten auf den Link und lass es klingeln, bis es aufhört.</German>
+        </Key>
+        <Key ID="STR_mptest_T46_fits">
+            <Original>Passt</Original>
+            <English>Passt</English>
+            <German>Passt</German>
+        </Key>
+        <Key ID="STR_mptest_T46_long">
+            <Original>Pause zu lang</Original>
+            <English>Pause zu lang</English>
+            <German>Pause zu lang</German>
+        </Key>
+        <Key ID="STR_mptest_T46_short">
+            <Original>Pause zu kurz</Original>
+            <English>Pause zu kurz</English>
+            <German>Pause zu kurz</German>
+        </Key>
+        <Key ID="STR_mptest_T46_link1">
+            <Original>Anna soll anrufen</Original>
+            <English>Anna soll anrufen</English>
+            <German>Anna soll anrufen</German>
+        </Key>
+        <Key ID="STR_mptest_T48_title">
+            <Original>Einheitlicher Aufbau und zwei Striche</Original>
+            <English>Einheitlicher Aufbau und zwei Striche</English>
+            <German>Einheitlicher Aufbau und zwei Striche</German>
+        </Key>
+        <Key ID="STR_mptest_T48_expected">
+            <Original>Alles ist gut lesbar und wirkt einheitlich. Rechts erscheint je Stufe ein Balken mehr, bei lautlos und Vibration ändert sich das Symbol.</Original>
+            <English>Alles ist gut lesbar und wirkt einheitlich. Rechts erscheint je Stufe ein Balken mehr, bei lautlos und Vibration ändert sich das Symbol.</English>
+            <German>Alles ist gut lesbar und wirkt einheitlich. Rechts erscheint je Stufe ein Balken mehr, bei lautlos und Vibration ändert sich das Symbol.</German>
+        </Key>
+        <Key ID="STR_mptest_T48_why">
+            <Original>Jeder Bildschirm hat jetzt oben Uhr und Datum, darunter den Titel. Der Strich zwischen beiden ist zur Probe.</Original>
+            <English>Jeder Bildschirm hat jetzt oben Uhr und Datum, darunter den Titel. Der Strich zwischen beiden ist zur Probe.</English>
+            <German>Jeder Bildschirm hat jetzt oben Uhr und Datum, darunter den Titel. Der Strich zwischen beiden ist zur Probe.</German>
+        </Key>
+        <Key ID="STR_mptest_T48_1">
+            <Original>Geh durch Startbildschirm, Menü (neue Reihenfolge), eine Liste und eine Nachricht und ruf jemanden an.</Original>
+            <English>Geh durch Startbildschirm, Menü (neue Reihenfolge), eine Liste und eine Nachricht und ruf jemanden an.</English>
+            <German>Geh durch Startbildschirm, Menü (neue Reihenfolge), eine Liste und eine Nachricht und ruf jemanden an.</German>
+        </Key>
+        <Key ID="STR_mptest_T48_2">
+            <Original>Blättere im Menü in der Liste Lautstärke (Volume): 5 bis 1, Vibration, lautlos.</Original>
+            <English>Blättere im Menü in der Liste Lautstärke (Volume): 5 bis 1, Vibration, lautlos.</English>
+            <German>Blättere im Menü in der Liste Lautstärke (Volume): 5 bis 1, Vibration, lautlos.</German>
+        </Key>
+        <Key ID="STR_mptest_T48_both">
+            <Original>Beide Striche behalten</Original>
+            <English>Beide Striche behalten</English>
+            <German>Beide Striche behalten</German>
+        </Key>
+        <Key ID="STR_mptest_T48_one">
+            <Original>Nur den Strich unter dem Titel</Original>
+            <English>Nur den Strich unter dem Titel</English>
+            <German>Nur den Strich unter dem Titel</German>
+        </Key>
+        <Key ID="STR_mptest_T48_bad">
+            <Original>Etwas stört</Original>
+            <English>Etwas stört</English>
+            <German>Etwas stört</German>
+        </Key>
+        <Key ID="STR_mptest_T49_title">
+            <Original>Klingelton und Lautstärke als Liste</Original>
+            <English>Klingelton und Lautstärke als Liste</English>
+            <German>Klingelton und Lautstärke als Liste</German>
+        </Key>
+        <Key ID="STR_mptest_T49_expected">
+            <Original>Beim Blättern hörst du jeden Eintrag. Erst die linke Taste (Select) speichert, die rechte lässt alles beim Alten. Gedrückt halten ändert die Lautstärke Stufe für Stufe, kurz drücken öffnet die Anrufliste.</Original>
+            <English>Beim Blättern hörst du jeden Eintrag. Erst die linke Taste (Select) speichert, die rechte lässt alles beim Alten. Gedrückt halten ändert die Lautstärke Stufe für Stufe, kurz drücken öffnet die Anrufliste.</English>
+            <German>Beim Blättern hörst du jeden Eintrag. Erst die linke Taste (Select) speichert, die rechte lässt alles beim Alten. Gedrückt halten ändert die Lautstärke Stufe für Stufe, kurz drücken öffnet die Anrufliste.</German>
+        </Key>
+        <Key ID="STR_mptest_T49_why">
+            <Original>Deine beiden Vorschläge: Listen statt Durchschalten, und Lautstärke direkt mit den Pfeilen.</Original>
+            <English>Deine beiden Vorschläge: Listen statt Durchschalten, und Lautstärke direkt mit den Pfeilen.</English>
+            <German>Deine beiden Vorschläge: Listen statt Durchschalten, und Lautstärke direkt mit den Pfeilen.</German>
+        </Key>
+        <Key ID="STR_mptest_T49_1">
+            <Original>Öffne im Menü Klingelton (Ringtone), blättere mit den Pfeilen und bestätige einen Ton. Geh noch einmal hinein und brich mit der rechten Taste (Back) ab.</Original>
+            <English>Öffne im Menü Klingelton (Ringtone), blättere mit den Pfeilen und bestätige einen Ton. Geh noch einmal hinein und brich mit der rechten Taste (Back) ab.</English>
+            <German>Öffne im Menü Klingelton (Ringtone), blättere mit den Pfeilen und bestätige einen Ton. Geh noch einmal hinein und brich mit der rechten Taste (Back) ab.</German>
+        </Key>
+        <Key ID="STR_mptest_T49_2">
+            <Original>Mach dasselbe mit der Lautstärke (Volume). Hoch ist überall lauter.</Original>
+            <English>Mach dasselbe mit der Lautstärke (Volume). Hoch ist überall lauter.</English>
+            <German>Mach dasselbe mit der Lautstärke (Volume). Hoch ist überall lauter.</German>
+        </Key>
+        <Key ID="STR_mptest_T49_3">
+            <Original>Halte auf dem Startbildschirm einen Pfeil gedrückt, mit der Maus und mit der Tastatur. Drücke ihn danach nur kurz.</Original>
+            <English>Halte auf dem Startbildschirm einen Pfeil gedrückt, mit der Maus und mit der Tastatur. Drücke ihn danach nur kurz.</English>
+            <German>Halte auf dem Startbildschirm einen Pfeil gedrückt, mit der Maus und mit der Tastatur. Drücke ihn danach nur kurz.</German>
+        </Key>
+        <Key ID="STR_mptest_T49_fits">
+            <Original>Alles passt</Original>
+            <English>Alles passt</English>
+            <German>Alles passt</German>
+        </Key>
+        <Key ID="STR_mptest_T49_slow">
+            <Original>Halten reagiert zu langsam</Original>
+            <English>Halten reagiert zu langsam</English>
+            <German>Halten reagiert zu langsam</German>
+        </Key>
+        <Key ID="STR_mptest_T49_fast">
+            <Original>Halten reagiert zu schnell</Original>
+            <English>Halten reagiert zu schnell</English>
+            <German>Halten reagiert zu schnell</German>
+        </Key>
+        <Key ID="STR_mptest_T49_bad">
+            <Original>Etwas anderes stört</Original>
+            <English>Etwas anderes stört</English>
+            <German>Etwas anderes stört</German>
+        </Key>
+        <Key ID="STR_mptest_T50_title">
+            <Original>Neues Telefon mit neuen Tasten</Original>
+            <English>Neues Telefon mit neuen Tasten</English>
+            <German>Neues Telefon mit neuen Tasten</German>
+        </Key>
+        <Key ID="STR_mptest_T50_expected">
+            <Original>Die Klickflächen passen zu den Tasten, und du weißt immer, welche Taste was tut.</Original>
+            <English>Die Klickflächen passen zu den Tasten, und du weißt immer, welche Taste was tut.</English>
+            <German>Die Klickflächen passen zu den Tasten, und du weißt immer, welche Taste was tut.</German>
+        </Key>
+        <Key ID="STR_mptest_T50_why">
+            <Original>Dein Bild ist eingebaut. Die beiden Tasten unter dem Display tun, was darüber steht. Grün ruft an, Rot legt auf.</Original>
+            <English>Dein Bild ist eingebaut. Die beiden Tasten unter dem Display tun, was darüber steht. Grün ruft an, Rot legt auf.</English>
+            <German>Dein Bild ist eingebaut. Die beiden Tasten unter dem Display tun, was darüber steht. Grün ruft an, Rot legt auf.</German>
+        </Key>
+        <Key ID="STR_mptest_T50_1">
+            <Original>Bediene das Telefon nur mit der Maus: Menü öffnen, etwas auswählen, zurückgehen.</Original>
+            <English>Bediene das Telefon nur mit der Maus: Menü öffnen, etwas auswählen, zurückgehen.</English>
+            <German>Bediene das Telefon nur mit der Maus: Menü öffnen, etwas auswählen, zurückgehen.</German>
+        </Key>
+        <Key ID="STR_mptest_T50_2">
+            <Original>Drücke ohne Nummer auf Grün, dann öffnet sich die Anrufliste. Drücke dort noch einmal auf Grün.</Original>
+            <English>Drücke ohne Nummer auf Grün, dann öffnet sich die Anrufliste. Drücke dort noch einmal auf Grün.</English>
+            <German>Drücke ohne Nummer auf Grün, dann öffnet sich die Anrufliste. Drücke dort noch einmal auf Grün.</German>
+        </Key>
+        <Key ID="STR_mptest_T50_3">
+            <Original>Mach dasselbe mit der Tastatur: Enter, Rücktaste, Num Enter und Num Minus.</Original>
+            <English>Mach dasselbe mit der Tastatur: Enter, Rücktaste, Num Enter und Num Minus.</English>
+            <German>Mach dasselbe mit der Tastatur: Enter, Rücktaste, Num Enter und Num Minus.</German>
+        </Key>
+        <Key ID="STR_mptest_T50_fits">
+            <Original>Alles passt</Original>
+            <English>Alles passt</English>
+            <German>Alles passt</German>
+        </Key>
+        <Key ID="STR_mptest_T50_labels">
+            <Original>Beschriftung stört</Original>
+            <English>Beschriftung stört</English>
+            <German>Beschriftung stört</German>
+        </Key>
+        <Key ID="STR_mptest_T50_keys">
+            <Original>Eine Taste tut etwas Falsches</Original>
+            <English>Eine Taste tut etwas Falsches</English>
+            <German>Eine Taste tut etwas Falsches</German>
+        </Key>
+        <Key ID="STR_mptest_T51_title">
+            <Original>Aus- und einschalten</Original>
+            <English>Aus- und einschalten</English>
+            <German>Aus- und einschalten</German>
+        </Key>
+        <Key ID="STR_mptest_T51_expected">
+            <Original>Das Display ist leer, solange das Telefon aus ist. Annas Nachricht kommt erst nach dem Einschalten.</Original>
+            <English>Das Display ist leer, solange das Telefon aus ist. Annas Nachricht kommt erst nach dem Einschalten.</English>
+            <German>Das Display ist leer, solange das Telefon aus ist. Annas Nachricht kommt erst nach dem Einschalten.</German>
+        </Key>
+        <Key ID="STR_mptest_T51_why">
+            <Original>Drei Wege: rote Taste lang drücken, ACE-Interaktion, Rechtsklick auf das Telefon im Inventar.</Original>
+            <English>Drei Wege: rote Taste lang drücken, ACE-Interaktion, Rechtsklick auf das Telefon im Inventar.</English>
+            <German>Drei Wege: rote Taste lang drücken, ACE-Interaktion, Rechtsklick auf das Telefon im Inventar.</German>
+        </Key>
+        <Key ID="STR_mptest_T51_1">
+            <Original>Schalte das Telefon mit der roten Taste aus und wieder ein.</Original>
+            <English>Schalte das Telefon mit der roten Taste aus und wieder ein.</English>
+            <German>Schalte das Telefon mit der roten Taste aus und wieder ein.</German>
+        </Key>
+        <Key ID="STR_mptest_T51_2">
+            <Original>Schalte es über die ACE-Interaktion und über das Kontextmenü im Inventar um.</Original>
+            <English>Schalte es über die ACE-Interaktion und über das Kontextmenü im Inventar um.</English>
+            <German>Schalte es über die ACE-Interaktion und über das Kontextmenü im Inventar um.</German>
+        </Key>
+        <Key ID="STR_mptest_T51_3">
+            <Original>Schalte es aus, klicke unten auf den Link, warte zehn Sekunden und schalte es wieder ein.</Original>
+            <English>Schalte es aus, klicke unten auf den Link, warte zehn Sekunden und schalte es wieder ein.</English>
+            <German>Schalte es aus, klicke unten auf den Link, warte zehn Sekunden und schalte es wieder ein.</German>
+        </Key>
+        <Key ID="STR_mptest_T51_fits">
+            <Original>Alles passt</Original>
+            <English>Alles passt</English>
+            <German>Alles passt</German>
+        </Key>
+        <Key ID="STR_mptest_T51_slow">
+            <Original>Rote Taste reagiert zu langsam</Original>
+            <English>Rote Taste reagiert zu langsam</English>
+            <German>Rote Taste reagiert zu langsam</German>
+        </Key>
+        <Key ID="STR_mptest_T51_fast">
+            <Original>Rote Taste reagiert zu schnell</Original>
+            <English>Rote Taste reagiert zu schnell</English>
+            <German>Rote Taste reagiert zu schnell</German>
+        </Key>
+        <Key ID="STR_mptest_T51_bad">
+            <Original>Etwas anderes stört</Original>
+            <English>Etwas anderes stört</English>
+            <German>Etwas anderes stört</German>
+        </Key>
+        <Key ID="STR_mptest_T51_link1">
+            <Original>Anna soll schreiben</Original>
+            <English>Anna soll schreiben</English>
+            <German>Anna soll schreiben</German>
+        </Key>
+        <Key ID="STR_mptest_T52_title">
+            <Original>Nachrichten brauchen einen Moment</Original>
+            <English>Nachrichten brauchen einen Moment</English>
+            <German>Nachrichten brauchen einen Moment</German>
+        </Key>
+        <Key ID="STR_mptest_T52_expected">
+            <Original>Ein Umschlag mit Pfeil heißt gesendet, mit Haken heißt angekommen.</Original>
+            <English>Ein Umschlag mit Pfeil heißt gesendet, mit Haken heißt angekommen.</English>
+            <German>Ein Umschlag mit Pfeil heißt gesendet, mit Haken heißt angekommen.</German>
+        </Key>
+        <Key ID="STR_mptest_T52_why">
+            <Original>Jede Nachricht ist bis zu fünf Sekunden unterwegs, bei jedem Empfänger verschieden lang.</Original>
+            <English>Jede Nachricht ist bis zu fünf Sekunden unterwegs, bei jedem Empfänger verschieden lang.</English>
+            <German>Jede Nachricht ist bis zu fünf Sekunden unterwegs, bei jedem Empfänger verschieden lang.</German>
+        </Key>
+        <Key ID="STR_mptest_T52_1">
+            <Original>Schreib Anna eine Nachricht und öffne danach Nachrichten (Messages).</Original>
+            <English>Schreib Anna eine Nachricht und öffne danach Nachrichten (Messages).</English>
+            <German>Schreib Anna eine Nachricht und öffne danach Nachrichten (Messages).</German>
+        </Key>
+        <Key ID="STR_mptest_T52_2">
+            <Original>Schreib auch an 1234 5678. Diese Nummer hat niemand, dort bleibt der Pfeil stehen.</Original>
+            <English>Schreib auch an 1234 5678. Diese Nummer hat niemand, dort bleibt der Pfeil stehen.</English>
+            <German>Schreib auch an 1234 5678. Diese Nummer hat niemand, dort bleibt der Pfeil stehen.</German>
+        </Key>
+        <Key ID="STR_mptest_T52_fits">
+            <Original>Passt</Original>
+            <English>Passt</English>
+            <German>Passt</German>
+        </Key>
+        <Key ID="STR_mptest_T52_long">
+            <Original>Dauert zu lang</Original>
+            <English>Dauert zu lang</English>
+            <German>Dauert zu lang</German>
+        </Key>
+        <Key ID="STR_mptest_T52_short">
+            <Original>Geht zu schnell</Original>
+            <English>Geht zu schnell</English>
+            <German>Geht zu schnell</German>
+        </Key>
+        <Key ID="STR_mptest_T53_title">
+            <Original>Sprengsatz per Telefon zünden</Original>
+            <English>Sprengsatz per Telefon zünden</English>
+            <German>Sprengsatz per Telefon zünden</German>
+        </Key>
+        <Key ID="STR_mptest_T53_expected">
+            <Original>Der Freiton klingt wie bei Anna. Das Klingeln ist gut zu hören, und du hast genug Zeit, um wegzukommen.</Original>
+            <English>Der Freiton klingt wie bei Anna. Das Klingeln ist gut zu hören, und du hast genug Zeit, um wegzukommen.</English>
+            <German>Der Freiton klingt wie bei Anna. Das Klingeln ist gut zu hören, und du hast genug Zeit, um wegzukommen.</German>
+        </Key>
+        <Key ID="STR_mptest_T53_why">
+            <Original>Der Freiton ist jetzt derselbe wie bei jedem Anruf. Der Sprengsatz klingelt ein- bis dreimal mit einem zufälligen Klingelton.</Original>
+            <English>Der Freiton ist jetzt derselbe wie bei jedem Anruf. Der Sprengsatz klingelt ein- bis dreimal mit einem zufälligen Klingelton.</English>
+            <German>Der Freiton ist jetzt derselbe wie bei jedem Anruf. Der Sprengsatz klingelt ein- bis dreimal mit einem zufälligen Klingelton.</German>
+        </Key>
+        <Key ID="STR_mptest_T53_1">
+            <Original>Klicke unten auf den Link. Nach acht Sekunden liegt ein Sprengsatz 50 Meter vor dir.</Original>
+            <English>Klicke unten auf den Link. Nach acht Sekunden liegt ein Sprengsatz 50 Meter vor dir.</English>
+            <German>Klicke unten auf den Link. Nach acht Sekunden liegt ein Sprengsatz 50 Meter vor dir.</German>
+        </Key>
+        <Key ID="STR_mptest_T53_2">
+            <Original>Drücke auf dem Startbildschirm kurz einen Pfeil, wähle IED 1 und ruf ihn an.</Original>
+            <English>Drücke auf dem Startbildschirm kurz einen Pfeil, wähle IED 1 und ruf ihn an.</English>
+            <German>Drücke auf dem Startbildschirm kurz einen Pfeil, wähle IED 1 und ruf ihn an.</German>
+        </Key>
+        <Key ID="STR_mptest_T53_3">
+            <Original>Wiederhole das ein paar Mal, auch mal näher dran.</Original>
+            <English>Wiederhole das ein paar Mal, auch mal näher dran.</English>
+            <German>Wiederhole das ein paar Mal, auch mal näher dran.</German>
+        </Key>
+        <Key ID="STR_mptest_T53_fits">
+            <Original>Alles passt</Original>
+            <English>Alles passt</English>
+            <German>Alles passt</German>
+        </Key>
+        <Key ID="STR_mptest_T53_loud">
+            <Original>Klingelt zu laut</Original>
+            <English>Klingelt zu laut</English>
+            <German>Klingelt zu laut</German>
+        </Key>
+        <Key ID="STR_mptest_T53_quiet">
+            <Original>Klingelt zu leise</Original>
+            <English>Klingelt zu leise</English>
+            <German>Klingelt zu leise</German>
+        </Key>
+        <Key ID="STR_mptest_T53_long">
+            <Original>Dauert zu lang</Original>
+            <English>Dauert zu lang</English>
+            <German>Dauert zu lang</German>
+        </Key>
+        <Key ID="STR_mptest_T53_bad">
+            <Original>Etwas anderes stört</Original>
+            <English>Etwas anderes stört</English>
+            <German>Etwas anderes stört</German>
+        </Key>
+        <Key ID="STR_mptest_T53_link1">
+            <Original>Sprengsatz legen</Original>
+            <English>Sprengsatz legen</English>
+            <German>Sprengsatz legen</German>
+        </Key>
+        <Key ID="STR_mptest_T54_title">
+            <Original>Snake</Original>
+            <English>Snake</English>
+            <German>Snake</German>
+        </Key>
+        <Key ID="STR_mptest_T54_expected">
+            <Original>Die Steuerung reagiert sofort, und das Tempo passt. Ein Anruf oder Schließen hält das Spiel an.</Original>
+            <English>Die Steuerung reagiert sofort, und das Tempo passt. Ein Anruf oder Schließen hält das Spiel an.</English>
+            <German>Die Steuerung reagiert sofort, und das Tempo passt. Ein Anruf oder Schließen hält das Spiel an.</German>
+        </Key>
+        <Key ID="STR_mptest_T54_why">
+            <Original>Deine Idee. Es liegt im Menü unter Extras und dort im Ordner Spiele (Games).</Original>
+            <English>Deine Idee. Es liegt im Menü unter Extras und dort im Ordner Spiele (Games).</English>
+            <German>Deine Idee. Es liegt im Menü unter Extras und dort im Ordner Spiele (Games).</German>
+        </Key>
+        <Key ID="STR_mptest_T54_1">
+            <Original>Starte Snake und spiel eine Runde mit den Pfeiltasten und eine mit der Maus auf 2, 4, 6 und 8.</Original>
+            <English>Starte Snake und spiel eine Runde mit den Pfeiltasten und eine mit der Maus auf 2, 4, 6 und 8.</English>
+            <German>Starte Snake und spiel eine Runde mit den Pfeiltasten und eine mit der Maus auf 2, 4, 6 und 8.</German>
+        </Key>
+        <Key ID="STR_mptest_T54_2">
+            <Original>Schließ das Telefon mitten im Spiel, öffne es wieder und spiel weiter.</Original>
+            <English>Schließ das Telefon mitten im Spiel, öffne es wieder und spiel weiter.</English>
+            <German>Schließ das Telefon mitten im Spiel, öffne es wieder und spiel weiter.</German>
+        </Key>
+        <Key ID="STR_mptest_T54_3">
+            <Original>Klicke unten auf den Link und spiel weiter, bis Anna anruft.</Original>
+            <English>Klicke unten auf den Link und spiel weiter, bis Anna anruft.</English>
+            <German>Klicke unten auf den Link und spiel weiter, bis Anna anruft.</German>
+        </Key>
+        <Key ID="STR_mptest_T54_fits">
+            <Original>Alles passt</Original>
+            <English>Alles passt</English>
+            <German>Alles passt</German>
+        </Key>
+        <Key ID="STR_mptest_T54_slow">
+            <Original>Zu langsam</Original>
+            <English>Zu langsam</English>
+            <German>Zu langsam</German>
+        </Key>
+        <Key ID="STR_mptest_T54_fast">
+            <Original>Zu schnell</Original>
+            <English>Zu schnell</English>
+            <German>Zu schnell</German>
+        </Key>
+        <Key ID="STR_mptest_T54_small">
+            <Original>Schlecht zu erkennen</Original>
+            <English>Schlecht zu erkennen</English>
+            <German>Schlecht zu erkennen</German>
+        </Key>
+        <Key ID="STR_mptest_T54_bad">
+            <Original>Etwas anderes stört</Original>
+            <English>Etwas anderes stört</English>
+            <German>Etwas anderes stört</German>
+        </Key>
+        <Key ID="STR_mptest_T54_link1">
+            <Original>Anna soll anrufen</Original>
+            <English>Anna soll anrufen</English>
+            <German>Anna soll anrufen</German>
+        </Key>
+        <Key ID="STR_mptest_T55_title">
+            <Original>Wecker und Timer</Original>
+            <English>Wecker und Timer</English>
+            <German>Wecker und Timer</German>
+        </Key>
+        <Key ID="STR_mptest_T55_expected">
+            <Original>Beide stehen klein auf dem Startbildschirm und klingeln pünktlich mit deinem Klingelton. Das Klingeln wiederholt sich dreimal.</Original>
+            <English>Beide stehen klein auf dem Startbildschirm und klingeln pünktlich mit deinem Klingelton. Das Klingeln wiederholt sich dreimal.</English>
+            <German>Beide stehen klein auf dem Startbildschirm und klingeln pünktlich mit deinem Klingelton. Das Klingeln wiederholt sich dreimal.</German>
+        </Key>
+        <Key ID="STR_mptest_T55_why">
+            <Original>Beide liegen im Menü unter Extras.</Original>
+            <English>Beide liegen im Menü unter Extras.</English>
+            <German>Beide liegen im Menü unter Extras.</German>
+        </Key>
+        <Key ID="STR_mptest_T55_1">
+            <Original>Stell den Timer auf 00:20, starte ihn mit der linken Taste und steck das Telefon weg.</Original>
+            <English>Stell den Timer auf 00:20, starte ihn mit der linken Taste und steck das Telefon weg.</English>
+            <German>Stell den Timer auf 00:20, starte ihn mit der linken Taste und steck das Telefon weg.</German>
+        </Key>
+        <Key ID="STR_mptest_T55_2">
+            <Original>Warte, bis es klingelt, öffne das Telefon und stell es mit der linken Taste ab.</Original>
+            <English>Warte, bis es klingelt, öffne das Telefon und stell es mit der linken Taste ab.</English>
+            <German>Warte, bis es klingelt, öffne das Telefon und stell es mit der linken Taste ab.</German>
+        </Key>
+        <Key ID="STR_mptest_T55_3">
+            <Original>Stell den Wecker auf eine Minute später als die Uhr auf dem Display.</Original>
+            <English>Stell den Wecker auf eine Minute später als die Uhr auf dem Display.</English>
+            <German>Stell den Wecker auf eine Minute später als die Uhr auf dem Display.</German>
+        </Key>
+        <Key ID="STR_mptest_T55_fits">
+            <Original>Alles passt</Original>
+            <English>Alles passt</English>
+            <German>Alles passt</German>
+        </Key>
+        <Key ID="STR_mptest_T55_short">
+            <Original>Klingelt zu kurz</Original>
+            <English>Klingelt zu kurz</English>
+            <German>Klingelt zu kurz</German>
+        </Key>
+        <Key ID="STR_mptest_T55_long">
+            <Original>Klingelt zu lang</Original>
+            <English>Klingelt zu lang</English>
+            <German>Klingelt zu lang</German>
+        </Key>
+        <Key ID="STR_mptest_T55_bad">
+            <Original>Etwas anderes stört</Original>
+            <English>Etwas anderes stört</English>
+            <German>Etwas anderes stört</German>
+        </Key>
+        <Key ID="STR_mptest_T57_title">
+            <Original>Echtzeit</Original>
+            <English>Echtzeit</English>
+            <German>Echtzeit</German>
+        </Key>
+        <Key ID="STR_mptest_T57_expected">
+            <Original>Die Uhr stimmt, und der Wecker klingelt pünktlich mit einem eigenen Piepen.</Original>
+            <English>Die Uhr stimmt, und der Wecker klingelt pünktlich mit einem eigenen Piepen.</English>
+            <German>Die Uhr stimmt, und der Wecker klingelt pünktlich mit einem eigenen Piepen.</German>
+        </Key>
+        <Key ID="STR_mptest_T57_why">
+            <Original>Deine Idee. Die Uhr deines PCs liegt unter Extras, mit eigenem Wecker.</Original>
+            <English>Deine Idee. Die Uhr deines PCs liegt unter Extras, mit eigenem Wecker.</English>
+            <German>Deine Idee. Die Uhr deines PCs liegt unter Extras, mit eigenem Wecker.</German>
+        </Key>
+        <Key ID="STR_mptest_T57_1">
+            <Original>Öffne Extras und dann Echtzeit (Real Time).</Original>
+            <English>Öffne Extras und dann Echtzeit (Real Time).</English>
+            <German>Öffne Extras und dann Echtzeit (Real Time).</German>
+        </Key>
+        <Key ID="STR_mptest_T57_2">
+            <Original>Stell den Wecker auf eine Minute später und warte.</Original>
+            <English>Stell den Wecker auf eine Minute später und warte.</English>
+            <German>Stell den Wecker auf eine Minute später und warte.</German>
+        </Key>
+        <Key ID="STR_mptest_T57_fits">
+            <Original>Alles passt</Original>
+            <English>Alles passt</English>
+            <German>Alles passt</German>
+        </Key>
+        <Key ID="STR_mptest_T57_bad">
+            <Original>Etwas stört</Original>
+            <English>Etwas stört</English>
+            <German>Etwas stört</German>
+        </Key>
+        <Key ID="STR_mptest_T56_title">
+            <Original>Ordner für Sprengsätze</Original>
+            <English>Ordner für Sprengsätze</English>
+            <German>Ordner für Sprengsätze</German>
+        </Key>
+        <Key ID="STR_mptest_T56_expected">
+            <Original>Der Ordner steht ganz oben und ist nach der Detonation wieder weg.</Original>
+            <English>Der Ordner steht ganz oben und ist nach der Detonation wieder weg.</English>
+            <German>Der Ordner steht ganz oben und ist nach der Detonation wieder weg.</German>
+        </Key>
+        <Key ID="STR_mptest_T56_why">
+            <Original>Deine Idee. Er erscheint nur, solange es Sprengsätze gibt.</Original>
+            <English>Deine Idee. Er erscheint nur, solange es Sprengsätze gibt.</English>
+            <German>Deine Idee. Er erscheint nur, solange es Sprengsätze gibt.</German>
+        </Key>
+        <Key ID="STR_mptest_T56_1">
+            <Original>Klicke unten auf den Link und warte acht Sekunden.</Original>
+            <English>Klicke unten auf den Link und warte acht Sekunden.</English>
+            <German>Klicke unten auf den Link und warte acht Sekunden.</German>
+        </Key>
+        <Key ID="STR_mptest_T56_2">
+            <Original>Öffne im Menü Kontakte (Contacts) und dort den obersten Eintrag Sprengsätze (Explosives).</Original>
+            <English>Öffne im Menü Kontakte (Contacts) und dort den obersten Eintrag Sprengsätze (Explosives).</English>
+            <German>Öffne im Menü Kontakte (Contacts) und dort den obersten Eintrag Sprengsätze (Explosives).</German>
+        </Key>
+        <Key ID="STR_mptest_T56_3">
+            <Original>Ruf IED 1 an und öffne danach noch einmal die Kontakte.</Original>
+            <English>Ruf IED 1 an und öffne danach noch einmal die Kontakte.</English>
+            <German>Ruf IED 1 an und öffne danach noch einmal die Kontakte.</German>
+        </Key>
+        <Key ID="STR_mptest_T56_fits">
+            <Original>Alles passt</Original>
+            <English>Alles passt</English>
+            <German>Alles passt</German>
+        </Key>
+        <Key ID="STR_mptest_T56_bad">
+            <Original>Etwas stört</Original>
+            <English>Etwas stört</English>
+            <German>Etwas stört</German>
+        </Key>
+        <Key ID="STR_mptest_T56_link1">
+            <Original>Sprengsatz legen</Original>
+            <English>Sprengsatz legen</English>
+            <German>Sprengsatz legen</German>
+        </Key>
+        <Key ID="STR_mptest_T47_title">
+            <Original>Sonst noch etwas?</Original>
+            <English>Sonst noch etwas?</English>
+            <German>Sonst noch etwas?</German>
+        </Key>
+        <Key ID="STR_mptest_T47_expected">
+            <Original>Nichts stört.</Original>
+            <English>Nichts stört.</English>
+            <German>Nichts stört.</German>
+        </Key>
+        <Key ID="STR_mptest_T47_1">
+            <Original>Benutze das Telefon so, wie du es im Spiel tun würdest.</Original>
+            <English>Benutze das Telefon so, wie du es im Spiel tun würdest.</English>
+            <German>Benutze das Telefon so, wie du es im Spiel tun würdest.</German>
+        </Key>
+        <Key ID="STR_mptest_T47_2">
+            <Original>Schreib unten in eine Notiz, was dich stört oder was fehlt.</Original>
+            <English>Schreib unten in eine Notiz, was dich stört oder was fehlt.</English>
+            <German>Schreib unten in eine Notiz, was dich stört oder was fehlt.</German>
+        </Key>
+        <Key ID="STR_mptest_ui_fits">
+            <Original>Alles passt</Original>
+            <English>Alles passt</English>
+            <German>Alles passt</German>
+        </Key>
+        <Key ID="STR_mptest_ui_early">
+            <Original>Ein Ton kommt zu früh</Original>
+            <English>Ein Ton kommt zu früh</English>
+            <German>Ein Ton kommt zu früh</German>
+        </Key>
+        <Key ID="STR_mptest_ui_late">
+            <Original>Ein Ton kommt zu spät</Original>
+            <English>Ein Ton kommt zu spät</English>
+            <German>Ein Ton kommt zu spät</German>
+        </Key>
+        <Key ID="STR_mptest_ui_missing">
+            <Original>Ein Ton fehlt</Original>
+            <English>Ein Ton fehlt</English>
+            <German>Ein Ton fehlt</German>
+        </Key>
+        <Key ID="STR_mptest_ui_ugly">
+            <Original>Klingt nicht gut</Original>
+            <English>Klingt nicht gut</English>
+            <German>Klingt nicht gut</German>
         </Key>
     </Package>
 </Project>

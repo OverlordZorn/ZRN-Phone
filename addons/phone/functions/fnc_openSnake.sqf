@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_openSnake
+ * call zrn_phone_fnc_openSnake
  *
  * Public: No
  */

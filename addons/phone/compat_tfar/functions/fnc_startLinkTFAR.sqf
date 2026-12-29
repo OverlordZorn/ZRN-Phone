@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * ["ace_phone_1", otherPlayer] call ace_phone_fnc_startLinkTFAR
+ * ["zrn_phone_1", otherPlayer] call zrn_phone_fnc_startLinkTFAR
  *
  * Public: No
  */

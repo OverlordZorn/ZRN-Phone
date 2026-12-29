@@ -15,7 +15,7 @@
  * None
  *
  * Example:
- * ["ACE_Phone_1", "HQ", "5550100", false] call ace_phone_fnc_setContact
+ * ["ZRN_Phone_1", "HQ", "5550100", false] call zrn_phone_fnc_setContact
  *
  * Public: No
  */
@@ -45,7 +45,7 @@ if (_name != "" && {_number != ""} && {!_isPersonal || {({_x select 2} count _co
 _sim set ["contacts", _contacts];
 
 private _holders = if (_device in GVAR(blockedDevices)) then {
-    allUnits select {_x call EFUNC(common,isPlayer) && {_device in (items _x)}}
+    allUnits select {_x call ACEFUNC(common,isPlayer) && {_device in (items _x)}}
 } else {
     [_sim get "number"] call FUNC(getHolders)
 };

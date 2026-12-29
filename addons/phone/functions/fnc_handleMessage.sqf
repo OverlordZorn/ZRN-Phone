@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * ["ACE_Phone_1", [1, "HQ", "Return to base", 12, 2]] call ace_phone_fnc_handleMessage
+ * ["ZRN_Phone_1", [1, "HQ", "Return to base", 12, 2]] call zrn_phone_fnc_handleMessage
  *
  * Public: No
  */

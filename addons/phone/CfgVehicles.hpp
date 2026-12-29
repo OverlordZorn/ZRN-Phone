@@ -36,7 +36,7 @@ class CfgVehicles {
                     exceptions[] = {"isNotSwimming", "isNotInside", "isNotSitting", "notOnMap"};
                     insertChildren = QUOTE(_player call FUNC(addPhoneActions));
                     showDisabled = 0;
-                    icon = QPATHTOEF(explosives,Data\UI\Cellphone_UI.paa);
+                    icon = QACEPATHTOEF(explosives,Data\UI\Cellphone_UI.paa);
                 };
             };
         };
@@ -45,7 +45,7 @@ class CfgVehicles {
     class Box_NATO_Support_F;
     class ACE_Box_Misc: Box_NATO_Support_F {
         class TransportItems {
-            MACRO_ADDITEM(ACE_Phone,6);
+            MACRO_ADDITEM(ZRN_Phone,6);
         };
     };
 
@@ -61,9 +61,9 @@ class CfgVehicles {
     };
 
     class GVAR(moduleBase): Module_F {
-        author = ECSTRING(common,ACETeam);
+        author = "OverlordZorn";
         category = "ACE";
-        icon = QPATHTOEF(explosives,Data\UI\Cellphone_UI.paa);
+        icon = QACEPATHTOEF(explosives,Data\UI\Cellphone_UI.paa);
         scope = 1;
         scopeCurator = 1;
         isGlobal = 0; // Only on the server
@@ -493,5 +493,15 @@ class CfgVehicles {
         class ModuleDescription: ModuleDescription {
             description = CSTRING(ModuleReception_Description);
         };
+    };
+
+    class ace_zeus_moduleBase;
+    class GVAR(moduleZeusMessage): ace_zeus_moduleBase {
+        author = "OverlordZorn";
+        curatorCanAttach = 1;
+        category = "ace_zeus_Utility";
+        displayName = CSTRING(ZeusMessage_DisplayName);
+        curatorInfoType = QGVAR(RscZeusMessage);
+        icon = QACEPATHTOEF(explosives,Data\UI\Cellphone_UI.paa);
     };
 };

@@ -1,6 +1,6 @@
 #include "script_component.hpp"
 
-[LINKFUNC(canDetonate)] call EFUNC(explosives,addDetonateHandler);
+[LINKFUNC(canDetonate)] call ACEFUNC(explosives,addDetonateHandler);
 
 if (isServer) then {
     [QGVAR(requestDevice), LINKFUNC(requestDevice)] call CBA_fnc_addEventHandler;
@@ -196,11 +196,11 @@ if (!hasInterface) exitWith {};
         call FUNC(updateDisplay);
     };
 }] call CBA_fnc_addEventHandler;
-[QEGVAR(explosives,addToSpeedDial), LINKFUNC(storeExplosives)] call CBA_fnc_addEventHandler;
+[QACEGVAR(explosives,addToSpeedDial), LINKFUNC(storeExplosives)] call CBA_fnc_addEventHandler;
 [QGVAR(addPhone), {
     params ["_unit", "_device"];
 
-    [_unit, _device] call EFUNC(common,addToInventory);
+    [_unit, _device] call ACEFUNC(common,addToInventory);
 }] call CBA_fnc_addEventHandler;
 [QGVAR(conversation), LINKFUNC(handleConversation)] call CBA_fnc_addEventHandler;
 [QGVAR(stopConversation), {
@@ -336,6 +336,16 @@ if (!hasInterface) exitWith {};
 
     playSound3D [QPATHTO_R(data\sounds\dial_tone.wss), objNull, false, eyePos _unit, 0.2 * _volume, 1, _range, 0, true];
 }] call CBA_fnc_addEventHandler;
+[QGVAR(messagesSent), {
+    params ["_count"];
+
+    if (_count == 0) exitWith {
+        [LSTRING(ZeusMessage_NoPhone)] call ACEFUNC(zeus,showMessage);
+    };
+
+    [LSTRING(ZeusMessage_Sent), _count] call ACEFUNC(zeus,showMessage);
+}] call CBA_fnc_addEventHandler;
+
 [QGVAR(playSound), {playSoundUI _this}] call CBA_fnc_addEventHandler;
 
 // Savegames contain the contacts from back then, saving another one would overwrite newer ones in the profile
@@ -358,6 +368,8 @@ if (GVAR(voiceOrder) isNotEqualTo []) then {
 };
 
 ["loadout", LINKFUNC(handleLoadout), true] call CBA_fnc_addPlayerEventHandler;
+// ACE clears its list of items before, in its own event handler
+["loadout", LINKFUNC(addDetonator), true] call CBA_fnc_addPlayerEventHandler;
 
 ["unit", {
     params ["_unit"];
@@ -397,8 +409,8 @@ if (GVAR(voiceOrder) isNotEqualTo []) then {
 }] call BIS_fnc_addScriptedEventHandler;
 
 // Show the numbers in ACE Arsenal
-if (["ace_arsenal"] call EFUNC(common,isModLoaded)) then {
-    [QEGVAR(arsenal,rightPanelFilled), {
+if (["ace_arsenal"] call ACEFUNC(common,isModLoaded)) then {
+    [QACEGVAR(arsenal,rightPanelFilled), {
         params ["_display", "_leftPanelIDC", "_rightPanelIDC"];
 
         if !(_leftPanelIDC in [2010, 2012, 2014] && {_rightPanelIDC == 38}) exitWith {};
@@ -417,7 +429,7 @@ if (["ace_arsenal"] call EFUNC(common,isModLoaded)) then {
 
 // Same in the vanilla inventory
 private _slots = ["CONTAINER"];
-private _icon = QPATHTOEF(explosives,Data\UI\Cellphone_UI.paa);
+private _icon = QACEPATHTOEF(explosives,Data\UI\Cellphone_UI.paa);
 [
     PHONE_CLASS, _slots, LLSTRING(Open), [], _icon,
     [{(_this select 0) call FUNC(canOpen)}, {(_this select 2) in GVAR(carried)}],
@@ -480,8 +492,8 @@ private _fnc_toggle = {
 
 [
     LLSTRING(DisplayName),
-    QPATHTOEF(explosives,Data\UI\Cellphone_UI.paa),
+    QACEPATHTOEF(explosives,Data\UI\Cellphone_UI.paa),
     {(ACE_player call FUNC(getPhones)) isNotEqualTo []},
     _fnc_toggle,
     {PHONE_DISPLAY closeDisplay 0}
-] call EFUNC(common,deviceKeyRegisterNew);
+] call ACEFUNC(common,deviceKeyRegisterNew);

@@ -11,7 +11,7 @@
  * Phone is reachable <BOOL>
  *
  * Example:
- * ["12345678"] call ace_phone_fnc_isReachable
+ * ["12345678"] call zrn_phone_fnc_isReachable
  *
  * Public: No
  */

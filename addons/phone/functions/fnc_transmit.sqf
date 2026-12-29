@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * ["12345678"] call ace_phone_fnc_transmit
+ * ["12345678"] call zrn_phone_fnc_transmit
  *
  * Public: No
  */

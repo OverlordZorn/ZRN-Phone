@@ -7,10 +7,10 @@
  * 0: Unit or number of the phone <OBJECT or STRING>
  *
  * Return Value:
- * [messages, calls, contacts] in the format of ace_phone_fnc_addContents, but newest first. Empty if there is no phone <ARRAY>
+ * [messages, calls, contacts] in the format of zrn_phone_fnc_addContents, but newest first. Empty if there is no phone <ARRAY>
  *
  * Example:
- * [player] call ace_phone_fnc_getContents
+ * [player] call zrn_phone_fnc_getContents
  *
  * Public: Yes
  */

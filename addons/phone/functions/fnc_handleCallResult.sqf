@@ -13,7 +13,7 @@
  * None
  *
  * Example:
- * [player, "ACE_Phone_1", "5550123", "busy"] call ace_phone_fnc_handleCallResult
+ * [player, "ZRN_Phone_1", "5550123", "busy"] call zrn_phone_fnc_handleCallResult
  *
  * Public: No
  */
@@ -25,23 +25,23 @@ TRACE_4("params",_unit,_device,_number,_result);
 if (_unit != ACE_player || {GVAR(state) != STATE_CALLING} || {GVAR(device) != _device} || {GVAR(input) != _number}) exitWith {};
 
 // ACE Explosives can only handle one call at a time
-if (_result == RESULT_EXPLOSIVE && {_unit getVariable [QEGVAR(explosives,dialing), false]}) then {
+if (_result == RESULT_EXPLOSIVE && {_unit getVariable [QACEGVAR(explosives,dialing), false]}) then {
     _result = RESULT_BUSY;
 };
 
-// ACE Explosives handles sounds and detonation
 if (_result == RESULT_EXPLOSIVE) exitWith {
     GVAR(state) = STATE_EXPLOSIVE;
     call FUNC(updateDisplay);
 
     // Goes on with the dial tone
-    [_unit, _number] call EFUNC(explosives,dialPhone);
+    [_unit, _number] call FUNC(dialExplosive);
 
     [{
-        !(_this getVariable [QEGVAR(explosives,dialing), false])
+        !(_this getVariable [QACEGVAR(explosives,dialing), false])
     }, {
         if (GVAR(state) != STATE_EXPLOSIVE) exitWith {};
 
+        stopSound GVAR(sound);
         GVAR(state) = STATE_RESULT;
         GVAR(result) = LLSTRING(CallEnded);
         GVAR(input) = "";

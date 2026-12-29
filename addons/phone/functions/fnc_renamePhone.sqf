@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * ["ACE_Phone_1", "12345678"] call ace_phone_fnc_renamePhone
+ * ["ZRN_Phone_1", "12345678"] call zrn_phone_fnc_renamePhone
  *
  * Public: No
  */

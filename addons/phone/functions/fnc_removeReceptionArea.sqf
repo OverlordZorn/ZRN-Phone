@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 /*
  * Author: OverlordZorn
- * Removes an area that was added with ace_phone_fnc_addReceptionArea. Must be called on the server.
+ * Removes an area that was added with zrn_phone_fnc_addReceptionArea. Must be called on the server.
  *
  * Arguments:
  * 0: ID of the area <NUMBER>
@@ -10,7 +10,7 @@
  * Area was removed <BOOL>
  *
  * Example:
- * [1] call ace_phone_fnc_removeReceptionArea
+ * [1] call zrn_phone_fnc_removeReceptionArea
  *
  * Public: Yes
  */

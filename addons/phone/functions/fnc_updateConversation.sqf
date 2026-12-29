@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * 1 call ace_phone_fnc_updateConversation
+ * 1 call zrn_phone_fnc_updateConversation
  *
  * Public: No
  */

@@ -12,7 +12,7 @@
  * Class name of the phone, empty if there are no more phones available <STRING>
  *
  * Example:
- * [player, ["ACE_Phone"]] call ace_phone_fnc_assignDevice
+ * [player, ["ZRN_Phone"]] call zrn_phone_fnc_assignDevice
  *
  * Public: No
  */

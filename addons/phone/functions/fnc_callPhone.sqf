@@ -23,7 +23,7 @@
  * Number of phones <NUMBER>
  *
  * Example:
- * [player, "Informant", "sounds\informant.ogg", "", {hint "Answered"}, [], -1, 60] call ace_phone_fnc_callPhone
+ * [player, "Informant", "sounds\informant.ogg", "", {hint "Answered"}, [], -1, 60] call zrn_phone_fnc_callPhone
  *
  * Public: Yes
  */

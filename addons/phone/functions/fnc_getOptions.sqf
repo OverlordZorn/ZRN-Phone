@@ -10,7 +10,7 @@
  * Options [name, option] <ARRAY>
  *
  * Example:
- * call ace_phone_fnc_getOptions
+ * call zrn_phone_fnc_getOptions
  *
  * Public: No
  */

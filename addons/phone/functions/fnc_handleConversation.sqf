@@ -16,7 +16,7 @@
  * None
  *
  * Example:
- * [player, "ACE_Phone_1", 1, "HQ", "", "Hello", false] call ace_phone_fnc_handleConversation
+ * [player, "ZRN_Phone_1", 1, "HQ", "", "Hello", false] call zrn_phone_fnc_handleConversation
  *
  * Public: No
  */

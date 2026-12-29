@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 /*
  * Author: OverlordZorn
- * Removes a phone number that was registered with ace_phone_fnc_registerNumber.
+ * Removes a phone number that was registered with zrn_phone_fnc_registerNumber.
  * Must be called on the server, does nothing on clients.
  *
  * Arguments:
@@ -11,7 +11,7 @@
  * Number was removed <BOOL>
  *
  * Example:
- * ["5550123"] call ace_phone_fnc_unregisterNumber
+ * ["5550123"] call zrn_phone_fnc_unregisterNumber
  *
  * Public: Yes
  */

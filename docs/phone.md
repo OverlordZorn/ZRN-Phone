@@ -142,7 +142,7 @@ Mission makers can use these modules in Eden Editor:
 - `Phone Object`: Hides a phone with messages, calls and contacts in an object.
 - `Phone Reception`: Area with bad or no reception, also for jammers.
 
-*(Not included in the standalone mod yet)* Zeus can send messages with `Phone Message` in the category `ACE Utility`. The [Phone Framework](framework.md) explains the options.
+Zeus can send messages with `Phone Message` in the category `ACE Utility`. The [Phone Framework](framework.md) explains the options.
 
 ## 3. Numbers
 The first phone of a player is their personal one. By default, its number is based on the player's Steam ID and is the same in all missions and on all servers. There is no Steam ID in singleplayer, so the number is a different one there. Any further phone gets a random number.
@@ -159,4 +159,4 @@ With the setting `Number of New Phones` every new phone can get a new number ins
 
 ## 4. Dependencies
 
-`acex_main`, `ace_explosives`, `ace_interaction`
+`zrn_main`, `ace_explosives`, `ace_interaction`

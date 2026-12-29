@@ -1,21 +1,21 @@
 #include "script_component.hpp"
 
 class CfgPatches {
-    class SUBPATCH_NAME {
+    class SUBADDON {
         name = COMPONENT_NAME;
         units[] = {};
         weapons[] = {};
         requiredVersion = REQUIRED_VERSION;
-        requiredAddons[] = {QUOTE(PATCH_NAME), "acre_api", "acre_sys_link"};
+        requiredAddons[] = {QUOTE(ADDON), "acre_api", "acre_sys_link"};
         skipWhenMissingDependencies = 1;
         author = "OverlordZorn";
         authors[] = {"OverlordZorn"};
-        url = "https://github.com/OverlordZorn/ACEX-Phone";
+        url = "https://github.com/OverlordZorn/ZRN-Phone";
         VERSION_CONFIG;
 
-        addonRootClass = QUOTE(PATCH_NAME);
+        addonRootClass = QUOTE(ADDON);
     };
 };
 
-#include "ACE_Phone_VoiceSystems.hpp"
+#include "ZRN_Phone_VoiceSystems.hpp"
 #include "CfgEventHandlers.hpp"

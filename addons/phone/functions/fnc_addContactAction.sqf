@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [cursorObject, "HQ", "5550100"] call ace_phone_fnc_addContactAction
+ * [cursorObject, "HQ", "5550100"] call zrn_phone_fnc_addContactAction
  *
  * Public: No
  */
@@ -24,13 +24,13 @@ if (isNull _object || {!hasInterface}) exitWith {};
 private _action = [
     format [QGVAR(saveContact_%1), _number],
     format [LLSTRING(SaveNumberOf), _name],
-    QPATHTOEF(explosives,Data\UI\Cellphone_UI.paa),
+    QACEPATHTOEF(explosives,Data\UI\Cellphone_UI.paa),
     {
         params ["", "_player", "_args"];
         _args params ["_name", "_number"];
 
         [QGVAR(takeContact), [(_player call FUNC(getPhones)) select 0, _name, _number]] call CBA_fnc_serverEvent;
-        [format [LLSTRING(ContactSaved), _name, _number call FUNC(formatNumber)]] call EFUNC(common,displayTextStructured);
+        [format [LLSTRING(ContactSaved), _name, _number call FUNC(formatNumber)]] call ACEFUNC(common,displayTextStructured);
     },
     {
         params ["", "_player", "_args"];
@@ -43,6 +43,6 @@ private _action = [
     },
     {},
     [_name, _number]
-] call EFUNC(interact_menu,createAction);
+] call ACEFUNC(interact_menu,createAction);
 
-[_object, 0, ["ACE_MainActions"], _action] call EFUNC(interact_menu,addActionToObject);
+[_object, 0, ["ACE_MainActions"], _action] call ACEFUNC(interact_menu,addActionToObject);

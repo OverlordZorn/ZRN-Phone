@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * ["list", "messages"] call ace_phone_fnc_openScreen
+ * ["list", "messages"] call zrn_phone_fnc_openScreen
  *
  * Public: No
  */

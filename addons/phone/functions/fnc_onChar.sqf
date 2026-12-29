@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * [displayNull, 65] call ace_phone_fnc_onChar
+ * [displayNull, 65] call zrn_phone_fnc_onChar
  *
  * Public: No
  */

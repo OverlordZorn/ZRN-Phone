@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * [[]] call ace_phone_fnc_setRealAlarm
+ * [[]] call zrn_phone_fnc_setRealAlarm
  *
  * Public: No
  */

@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [LOGIC, [], true] call ace_phone_fnc_moduleObject
+ * [LOGIC, [], true] call zrn_phone_fnc_moduleObject
  *
  * Public: No
  */
@@ -58,4 +58,4 @@ _logic setVariable [QGVAR(isCreated), true];
         ((_logic getVariable ["calls", ""]) call FUNC(parseEntries)) apply {[_x select 1, _x select 0, _x select 2]},
         ((_logic getVariable ["contacts", ""]) call FUNC(parseEntries)) apply {[_x select 1, _x select 3]}
     ] call FUNC(addContents);
-}, [_logic]] call EFUNC(common,runAfterSettingsInit);
+}, [_logic]] call ACEFUNC(common,runAfterSettingsInit);

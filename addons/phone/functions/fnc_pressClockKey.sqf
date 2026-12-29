@@ -11,7 +11,7 @@
  * Key was handled <BOOL>
  *
  * Example:
- * ["5", 0] call ace_phone_fnc_pressClockKey
+ * ["5", 0] call zrn_phone_fnc_pressClockKey
  *
  * Public: No
  */

@@ -16,7 +16,7 @@
  * None
  *
  * Example:
- * [1, netId player, player, "ACE_Phone_1", "12345678", "5550123"] call ace_phone_fnc_finishCall
+ * [1, netId player, player, "ZRN_Phone_1", "12345678", "5550123"] call zrn_phone_fnc_finishCall
  *
  * Public: No
  */

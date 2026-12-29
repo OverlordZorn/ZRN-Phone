@@ -30,7 +30,59 @@ class CfgFunctions {
     class autotest_suite {
         class suites {
             file = "tests";
-            class example {};
+            class phone {};
+            class messages {};
+            class phoneloop {};
+            class crows {};
+            class snake {};
+            class apps {};
+            class api {};
+            class modules {};
+            class blockold {};
+            class voice {};
         };
+    };
+
+};
+
+// Applications of a mission, for the suite "apps"
+class ZRN_Phone_Apps {
+    class at_app {
+        displayName = "Codes";
+        detail = "'detail'";
+        condition = "missionNamespace getVariable ['at_showApp', false]";
+        onOpen = "at_appLog pushBack 'open'";
+        onKey = "params ['_key']; at_appLog pushBack _key; _key == 'clear' && {count at_appLog < 6}";
+        onDraw = "['Title', ['one', 'two', 'three', 'four'], 'info', 'Left']";
+        onClose = "at_appLog pushBack 'close'";
+    };
+    class at_empty {
+        displayName = "Empty";
+        condition = "missionNamespace getVariable ['at_showApp', false]";
+    };
+};
+
+// For the suite "api"
+class CfgSounds {
+    sounds[] = {};
+    class at_sound {
+        name = "at_sound";
+        sound[] = {"sounds\call.wss", 1, 1};
+        titles[] = {};
+    };
+};
+
+// Silent voice system: only writes down what ACE Phone tells it. Off until the test sets at_room and at_voice
+class ZRN_Phone_VoiceSystems {
+    class at_silent {
+        priority = 10;
+        condition = "missionNamespace getVariable ['at_voice', false]";
+        getRoom = "missionNamespace getVariable ['at_room', '']";
+        onStart = "at_links pushBack (['start'] + _this)";
+        onUpdate = "at_links pushBack (['update'] + _this)";
+        onStop = "at_links pushBack (['stop'] + _this)";
+        onServerStart = "at_serverLinks pushBack (['start'] + _this); !(missionNamespace getVariable ['at_noLine', false])";
+        onServerUpdate = "at_serverLinks pushBack (['update'] + _this)";
+        onServerStop = "at_serverLinks pushBack (['stop'] + _this)";
     };
 };

@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_silence
+ * call zrn_phone_fnc_silence
  *
  * Public: No
  */

@@ -21,7 +21,7 @@
  * Number of phones <NUMBER>
  *
  * Example:
- * ["55501234", [["Boris", "The truck leaves at 5", 22.5]], [["5550100", 23]], [["Boris", "5550100"]]] call ace_phone_fnc_addContents
+ * ["55501234", [["Boris", "The truck leaves at 5", 22.5]], [["5550100", 23]], [["Boris", "5550100"]]] call zrn_phone_fnc_addContents
  *
  * Public: Yes
  */

@@ -11,7 +11,7 @@
  * Data, empty if the phone is unknown <HASHMAP>
  *
  * Example:
- * ["ACE_Phone_1"] call ace_phone_fnc_getSim
+ * ["ZRN_Phone_1"] call zrn_phone_fnc_getSim
  *
  * Public: No
  */

@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * [3] call ace_phone_fnc_releaseKey
+ * [3] call zrn_phone_fnc_releaseKey
  *
  * Public: No
  */

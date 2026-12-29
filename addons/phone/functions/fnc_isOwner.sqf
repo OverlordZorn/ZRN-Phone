@@ -12,7 +12,7 @@
  * Unit is the owner <BOOL>
  *
  * Example:
- * ["ACE_Phone_1", player] call ace_phone_fnc_isOwner
+ * ["ZRN_Phone_1", player] call zrn_phone_fnc_isOwner
  *
  * Public: No
  */

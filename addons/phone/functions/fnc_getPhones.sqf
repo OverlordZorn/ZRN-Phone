@@ -11,14 +11,14 @@
  * Class names <ARRAY>
  *
  * Example:
- * player call ace_phone_fnc_getPhones
+ * player call zrn_phone_fnc_getPhones
  *
  * Public: No
  */
 
 params ["_unit"];
 
-private _phones = (_unit call EFUNC(common,uniqueItems)) select {_x in GVAR(carried)};
+private _phones = (_unit call ACEFUNC(common,uniqueItems)) select {_x in GVAR(carried)};
 
 if (count _phones < 2) exitWith {_phones};
 

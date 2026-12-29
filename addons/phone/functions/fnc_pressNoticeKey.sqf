@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * ["select"] call ace_phone_fnc_pressNoticeKey
+ * ["select"] call zrn_phone_fnc_pressNoticeKey
  *
  * Public: No
  */

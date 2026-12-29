@@ -13,7 +13,7 @@
  * None
  *
  * Example:
- * ["2", 3] call ace_phone_fnc_holdKey
+ * ["2", 3] call zrn_phone_fnc_holdKey
  *
  * Public: No
  */

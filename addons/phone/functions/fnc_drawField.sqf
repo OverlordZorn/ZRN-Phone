@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [[84, 83, 82, 81], [100]] call ace_phone_fnc_drawField
+ * [[84, 83, 82, 81], [100]] call zrn_phone_fnc_drawField
  *
  * Public: No
  */

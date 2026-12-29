@@ -12,7 +12,7 @@
  * 1: Volume <NUMBER>
  *
  * Example:
- * call ace_phone_fnc_getSelectedAlert
+ * call zrn_phone_fnc_getSelectedAlert
  *
  * Public: No
  */

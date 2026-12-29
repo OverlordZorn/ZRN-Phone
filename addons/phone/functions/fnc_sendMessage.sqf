@@ -19,7 +19,7 @@
  * Number of recipients, including personal numbers nobody has yet <NUMBER>
  *
  * Example:
- * [player, "Return to base", "HQ"] call ace_phone_fnc_sendMessage
+ * [player, "Return to base", "HQ"] call zrn_phone_fnc_sendMessage
  *
  * Public: Yes
  */

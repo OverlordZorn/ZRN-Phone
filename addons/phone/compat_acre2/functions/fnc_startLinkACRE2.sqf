@@ -12,7 +12,7 @@
  * Players are connected <BOOL>
  *
  * Example:
- * ["ace_phone_1", [player, otherPlayer], [1, 0.5]] call ace_phone_fnc_startLinkACRE2
+ * ["zrn_phone_1", [player, otherPlayer], [1, 0.5]] call zrn_phone_fnc_startLinkACRE2
  *
  * Public: No
  */

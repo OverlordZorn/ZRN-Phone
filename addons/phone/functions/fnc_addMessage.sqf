@@ -15,7 +15,7 @@
  * Message ID <NUMBER>
  *
  * Example:
- * ["12345678", "HQ", "Return to base", 2] call ace_phone_fnc_addMessage
+ * ["12345678", "HQ", "Return to base", 2] call zrn_phone_fnc_addMessage
  *
  * Public: No
  */

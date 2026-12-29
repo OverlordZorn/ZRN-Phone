@@ -15,7 +15,7 @@
  * Players are connected <BOOL>
  *
  * Example:
- * [player, "12345678", otherPlayer, "87654321", "My_VoiceSystem"] call ace_phone_fnc_startVoiceCall
+ * [player, "12345678", otherPlayer, "87654321", "My_VoiceSystem"] call zrn_phone_fnc_startVoiceCall
  *
  * Public: No
  */

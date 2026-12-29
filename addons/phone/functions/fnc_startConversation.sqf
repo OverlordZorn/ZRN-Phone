@@ -19,7 +19,7 @@
  * None
  *
  * Example:
- * [player, "ACE_Phone_1", "12345678", "HQ", "", "Hello"] call ace_phone_fnc_startConversation
+ * [player, "ZRN_Phone_1", "12345678", "HQ", "", "Hello"] call zrn_phone_fnc_startConversation
  *
  * Public: No
  */

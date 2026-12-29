@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * ["ACE_Phone_1", "12345678", false] call ace_phone_fnc_handleMissedCall
+ * ["ZRN_Phone_1", "12345678", false] call zrn_phone_fnc_handleMissedCall
  *
  * Public: No
  */

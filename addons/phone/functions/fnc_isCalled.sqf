@@ -11,7 +11,7 @@
  * Number is being called <BOOL>
  *
  * Example:
- * ["12345678"] call ace_phone_fnc_isCalled
+ * ["12345678"] call zrn_phone_fnc_isCalled
  *
  * Public: No
  */

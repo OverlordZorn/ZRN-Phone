@@ -11,7 +11,7 @@
  * Contact is on the card <BOOL>
  *
  * Example:
- * "5550100" call ace_phone_fnc_isOnCard
+ * "5550100" call zrn_phone_fnc_isOnCard
  *
  * Public: No
  */

@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * ["ace_phone_1", [1, 0.5]] call ace_phone_fnc_updateLinkACRE2
+ * ["zrn_phone_1", [1, 0.5]] call zrn_phone_fnc_updateLinkACRE2
  *
  * Public: No
  */

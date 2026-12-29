@@ -1,11 +1,11 @@
 mainprefix = "z"
-prefix = "acex"
+prefix = "zrn"
 
-name = "ACEX Phone"
+name = "ZRN Phone"
 
 [properties]
 author = "OverlordZorn"
-url = "https://github.com/OverlordZorn/ACEX-Phone"
+url = "https://github.com/OverlordZorn/ZRN-Phone"
 
 [binarize]
 # enabled = true # Default: true

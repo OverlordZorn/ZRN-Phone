@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * ["Saved"] call ace_phone_fnc_showResult
+ * ["Saved"] call zrn_phone_fnc_showResult
  *
  * Public: No
  */

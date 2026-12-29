@@ -16,7 +16,7 @@
  * None
  *
  * Example:
- * ["ACE_Phone_1", player, "z\ace\addons\phone\data\sounds\ring_beep.wss", 1, 3, 1] call ace_phone_fnc_startRinging
+ * ["ZRN_Phone_1", player, "z\zrn\addons\phone\data\sounds\ring_beep.wss", 1, 3, 1] call zrn_phone_fnc_startRinging
  *
  * Public: No
  */

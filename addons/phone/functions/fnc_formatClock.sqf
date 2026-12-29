@@ -10,7 +10,7 @@
  * Formatted time <STRING>
  *
  * Example:
- * [390] call ace_phone_fnc_formatClock
+ * [390] call zrn_phone_fnc_formatClock
  *
  * Public: No
  */

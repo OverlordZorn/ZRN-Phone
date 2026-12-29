@@ -10,7 +10,7 @@
  * Number <STRING>
  *
  * Example:
- * "555 0123" call ace_phone_fnc_sanitizeNumber
+ * "555 0123" call zrn_phone_fnc_sanitizeNumber
  *
  * Public: No
  */

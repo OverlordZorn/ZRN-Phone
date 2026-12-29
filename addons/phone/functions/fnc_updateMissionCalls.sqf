@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 /*
  * Author: OverlordZorn
- * Starts, repeats and ends the calls of ace_phone_fnc_callPhone, and ends conversations of players who are gone.
+ * Starts, repeats and ends the calls of zrn_phone_fnc_callPhone, and ends conversations of players who are gone.
  * Runs twice per second on the server.
  *
  * Arguments:
@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_updateMissionCalls
+ * call zrn_phone_fnc_updateMissionCalls
  *
  * Public: No
  */
@@ -65,7 +65,7 @@
 
     (GVAR(conversations) get _x) params ["_id", "_unit"];
 
-    if (!alive _unit || {!(_unit call EFUNC(common,isPlayer))}) then {
+    if (!alive _unit || {!(_unit call ACEFUNC(common,isPlayer))}) then {
         [_id, false] call FUNC(endConversation);
     };
 } forEach (keys GVAR(conversations));

@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * [netId player] call ace_phone_fnc_endCall
+ * [netId player] call zrn_phone_fnc_endCall
  *
  * Public: No
  */

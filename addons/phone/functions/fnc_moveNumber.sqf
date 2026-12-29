@@ -11,7 +11,7 @@
  * Class name of the new phone, empty if there are no more phones available <STRING>
  *
  * Example:
- * ["12345678"] call ace_phone_fnc_moveNumber
+ * ["12345678"] call zrn_phone_fnc_moveNumber
  *
  * Public: No
  */

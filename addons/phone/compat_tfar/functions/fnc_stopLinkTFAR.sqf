@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * ["ace_phone_1"] call ace_phone_fnc_stopLinkTFAR
+ * ["zrn_phone_1"] call zrn_phone_fnc_stopLinkTFAR
  *
  * Public: No
  */

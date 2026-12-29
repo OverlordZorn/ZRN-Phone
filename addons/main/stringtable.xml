@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Project name="acex">
+<Project name="ZRN">
     <Package name="Main">
-        <Key ID="STR_acex_main_author">
+        <Key ID="STR_zrn_main_author">
             <English>OverlordZorn</English>
         </Key>
-        <Key ID="STR_acex_main_url">
-            <English>https://github.com/OverlordZorn/ACEX-Phone</English>
+        <Key ID="STR_zrn_main_url">
+            <English>https://github.com/OverlordZorn/ZRN-Phone</English>
         </Key>
     </Package>
 </Project>

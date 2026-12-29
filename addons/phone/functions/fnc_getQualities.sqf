@@ -11,7 +11,7 @@
  * Quality from 0 to 1 for each number <ARRAY>
  *
  * Example:
- * [["12345678", "87654321"]] call ace_phone_fnc_getQualities
+ * [["12345678", "87654321"]] call zrn_phone_fnc_getQualities
  *
  * Public: No
  */

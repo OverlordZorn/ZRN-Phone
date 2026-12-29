@@ -16,7 +16,7 @@
  * None
  *
  * Example:
- * [LOGIC, {systemChat (_this select 0)}, [], {true}] call ace_phone_fnc_runForRecipients
+ * [LOGIC, {systemChat (_this select 0)}, [], {true}] call zrn_phone_fnc_runForRecipients
  *
  * Public: No
  */
@@ -51,4 +51,4 @@ private _includeLater = _recipients == RECIPIENTS_NUMBERS || {CBA_missionTime < 
 
         [_recipients, _source, _code, _args, _includeLater] call FUNC(forEachPhone);
     }, _this select 0, _this select 1] call CBA_fnc_waitAndExecute;
-}, [[_recipients, _source, _code, _args, _includeLater, _fnc_isAvailable], (_logic getVariable ["delay", 0]) max 0]] call EFUNC(common,runAfterSettingsInit);
+}, [[_recipients, _source, _code, _args, _includeLater, _fnc_isAvailable], (_logic getVariable ["delay", 0]) max 0]] call ACEFUNC(common,runAfterSettingsInit);

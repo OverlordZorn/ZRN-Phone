@@ -10,7 +10,7 @@
  * Server and channel, empty if the player is not connected <STRING>
  *
  * Example:
- * call ace_phone_fnc_getRoomTFAR
+ * call zrn_phone_fnc_getRoomTFAR
  *
  * Public: No
  */

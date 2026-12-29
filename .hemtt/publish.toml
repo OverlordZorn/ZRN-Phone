@@ -1,0 +1,10 @@
+# hemtt publish: development version on the Steam Workshop, there is no stable version yet
+title = "ZRN Phone - DEV Version"
+visibility = "unlisted"
+tags = ["Mod", "Equipment", "Mechanics"]
+description = ".steam/dev/description.md"
+preview = ".steam/dev/preview.png"
+required_items = ["450814997", "463939057"]
+additional_previews = [
+    { type = "youtube", video_id = "8Bf24MY8Dlw" },
+]

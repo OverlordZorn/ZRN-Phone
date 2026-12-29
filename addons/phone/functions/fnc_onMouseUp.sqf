@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * [_ctrlKey, 0] call ace_phone_fnc_onMouseUp
+ * [_ctrlKey, 0] call zrn_phone_fnc_onMouseUp
  *
  * Public: No
  */

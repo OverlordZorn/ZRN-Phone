@@ -44,3 +44,20 @@ mission = "mptest.VR"
 # tools\autotest.ps1 runs it and reports the result. The game starts the preview and quits by itself.
 [autotest]
 mission = "autotest.VR"
+
+# Mods the phone works with
+[crows]
+extends = "default"
+workshop = ["2515887728"] # Crows Electronic Warfare
+
+[acre]
+extends = "default"
+workshop = ["751965892"] # ACRE2
+
+[tfar]
+extends = "default"
+workshop = ["894678801"] # TFAR Beta
+
+# Chained before autotest, only for suites that need no sound output
+[silent]
+parameters = ["-noSound"]

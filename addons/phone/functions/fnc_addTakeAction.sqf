@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * [cursorObject] call ace_phone_fnc_addTakeAction
+ * [cursorObject] call zrn_phone_fnc_addTakeAction
  *
  * Public: No
  */
@@ -22,13 +22,13 @@ if (isNull _object || {!hasInterface}) exitWith {};
 private _action = [
     QGVAR(take),
     LLSTRING(TakePhone),
-    QPATHTOEF(explosives,Data\UI\Cellphone_UI.paa),
+    QACEPATHTOEF(explosives,Data\UI\Cellphone_UI.paa),
     {
         params ["_target", "_player"];
 
         [QGVAR(takePhone), [_player, _target]] call CBA_fnc_serverEvent;
     },
     {(_this select 0) getVariable [QGVAR(hasPhone), false]}
-] call EFUNC(interact_menu,createAction);
+] call ACEFUNC(interact_menu,createAction);
 
-[_object, 0, ["ACE_MainActions"], _action] call EFUNC(interact_menu,addActionToObject);
+[_object, 0, ["ACE_MainActions"], _action] call ACEFUNC(interact_menu,addActionToObject);

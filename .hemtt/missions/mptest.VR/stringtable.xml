@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Project name="MP test">
+<Project name="ACE Phone MP test">
     <Package name="mptest">
         <!-- the framework's own texts: keep every key -->
         <Key ID="STR_mptest_ui_subject">
@@ -106,18 +106,22 @@
             <English>Your answer:</English>
             <German>Deine Antwort:</German>
         </Key>
-        <!-- your tests: STR_mptest_group_<name>, STR_mptest_go_<point>, STR_mptest_<id>_... -->
+        <!-- the tests of fn_tests.sqf: STR_mptest_group_<name>, STR_mptest_<id>_... -->
         <Key ID="STR_mptest_group_start">
             <English>Getting started</English>
             <German>Einstieg</German>
         </Key>
-        <Key ID="STR_mptest_group_example">
-            <English>Example</English>
-            <German>Beispiel</German>
+        <Key ID="STR_mptest_group_sounds">
+            <English>Phone: sounds</English>
+            <German>Telefon: Töne</German>
         </Key>
-        <Key ID="STR_mptest_go_flag">
-            <English>The flag</English>
-            <German>Die Flagge</German>
+        <Key ID="STR_mptest_group_handling">
+            <English>Phone: handling</English>
+            <German>Telefon: Bedienung</German>
+        </Key>
+        <Key ID="STR_mptest_auto_expected">
+            <English>The unattended round with two clients checks this one, there is nothing to do.</English>
+            <German>Das prüft die automatische Runde mit zwei Clients, hier ist nichts zu tun.</German>
         </Key>
         <Key ID="STR_mptest_E01_title">
             <English>Wait for the first checks</English>
@@ -139,53 +143,333 @@
             <English>No line with 'FAIL' shows up in the chat.</English>
             <German>Im Chat erscheint keine Zeile mit 'FAIL'.</German>
         </Key>
-        <Key ID="STR_mptest_X01_title">
-            <English>Meet at the flag</English>
-            <German>An der Flagge treffen</German>
+        <Key ID="STR_mptest_P01_title">
+            <English>Empty server: script number and phone of an AI unit</English>
+            <German>Leerer Server: Skriptnummer und Telefon einer KI-Einheit</German>
         </Key>
-        <Key ID="STR_mptest_X01_why">
-            <English>Shows a test that the game decides alone.</English>
-            <German>Zeigt einen Test, den das Spiel allein entscheidet.</German>
+        <Key ID="STR_mptest_P02_title">
+            <English>Personal phone right after joining</English>
+            <German>Persönliches Telefon direkt nach dem Beitreten</German>
         </Key>
-        <Key ID="STR_mptest_X01_who">
-            <English>1 player</English>
-            <German>1 Spieler</German>
+        <Key ID="STR_mptest_P03_title">
+            <English>Calling a number registered by script</English>
+            <German>Anruf bei einer Skriptnummer</German>
         </Key>
-        <Key ID="STR_mptest_X01_1">
-            <English>Walk to the flag, closer than 5 m.</English>
-            <German>Geh zur Flagge, näher als 5 m.</German>
+        <Key ID="STR_mptest_P04_title">
+            <English>Lost phone comes back, two new phones at once</English>
+            <German>Verlorenes Telefon kommt zurück, zwei neue auf einmal</German>
         </Key>
-        <Key ID="STR_mptest_X01_expected">
-            <English>The step is ticked off for everyone.</English>
-            <German>Der Schritt wird bei allen abgehakt.</German>
+        <Key ID="STR_mptest_P05_title">
+            <English>Late joiner with a number from the mission</English>
+            <German>Später beigetretener Spieler mit Nummer aus der Mission</German>
         </Key>
-        <Key ID="STR_mptest_X02_title">
-            <English>Same flag for everyone</English>
-            <German>Dieselbe Flagge für alle</German>
+        <Key ID="STR_mptest_P06_title">
+            <English>Calls between two players</English>
+            <German>Anrufe zwischen zwei Spielern</German>
         </Key>
-        <Key ID="STR_mptest_X02_why">
-            <English>Shows a test that only people can judge.</English>
-            <German>Zeigt einen Test, den nur Menschen beurteilen können.</German>
+        <Key ID="STR_mptest_P07_title">
+            <English>Phone given to another player</English>
+            <German>Telefon an einen anderen Spieler gegeben</German>
         </Key>
-        <Key ID="STR_mptest_X02_who">
+        <Key ID="STR_mptest_P08_title">
+            <English>Ringing reaches everybody in the vehicle</English>
+            <German>Klingeln erreicht alle im Fahrzeug</German>
+        </Key>
+        <Key ID="STR_mptest_P09_title">
+            <English>Client dials a cellphone IED</English>
+            <German>Client ruft eine Sprengfalle an</German>
+        </Key>
+        <Key ID="STR_mptest_P10_title">
+            <English>Phone of an AI unit</English>
+            <German>Telefon einer KI-Einheit</German>
+        </Key>
+        <Key ID="STR_mptest_P11_title">
+            <English>Death during a call and respawn</English>
+            <German>Tod während eines Anrufs und Respawn</German>
+        </Key>
+        <Key ID="STR_mptest_P12_title">
+            <English>Called player has left the server</English>
+            <German>Angerufener Spieler hat den Server verlassen</German>
+        </Key>
+        <Key ID="STR_mptest_P13_title">
+            <English>Message to a friend who joins later</English>
+            <German>Nachricht an einen Freund, der später beitritt</German>
+        </Key>
+        <Key ID="STR_mptest_P14_title">
+            <English>Messages between the clients</English>
+            <German>Nachrichten zwischen den Clients</German>
+        </Key>
+        <Key ID="STR_mptest_P15_title">
+            <English>Switched off</English>
+            <German>Ausgeschaltet</German>
+        </Key>
+        <Key ID="STR_mptest_P16_title">
+            <English>Reception</English>
+            <German>Empfang</German>
+        </Key>
+        <Key ID="STR_mptest_P17_title">
+            <English>Transmitting</English>
+            <German>Senden</German>
+        </Key>
+        <Key ID="STR_mptest_P18_title">
+            <English>What people nearby hear</English>
+            <German>Was Umstehende hören</German>
+        </Key>
+        <Key ID="STR_mptest_H01_title">
+            <English>Ringing at volumes 1 to 5</English>
+            <German>Klingeln bei Lautstärke 1 bis 5</German>
+        </Key>
+        <Key ID="STR_mptest_H01_why">
+            <English>Everybody nearby should hear a ringing phone, further away with a higher volume.</English>
+            <German>Ein klingelndes Telefon sollen alle in der Nähe hören, bei höherer Lautstärke auch weiter weg.</German>
+        </Key>
+        <Key ID="STR_mptest_H01_who">
+            <English>2 players outside of vehicles, better 3</English>
+            <German>2 Spieler außerhalb von Fahrzeugen, besser 3</German>
+        </Key>
+        <Key ID="STR_mptest_H01_1">
+            <English>One player holds the phone. They open it, press the left key below the display, go to 'Volume' and set 1.</English>
+            <German>Ein Spieler hält das Telefon. Er öffnet es, drückt die linke Taste unter dem Display, geht auf 'Lautstärke' und stellt 1 ein.</German>
+        </Key>
+        <Key ID="STR_mptest_H01_2">
+            <English>The others stand 5 m away. One of them calls the number that the phone of the first player shows.</English>
+            <German>Die anderen stellen sich 5 m entfernt hin. Einer ruft die Nummer an, die das Telefon des ersten Spielers zeigt.</German>
+        </Key>
+        <Key ID="STR_mptest_H01_3">
+            <English>Repeat this with volumes 2, 3, 4 and 5.</English>
+            <German>Wiederholt das mit den Lautstärken 2, 3, 4 und 5.</German>
+        </Key>
+        <Key ID="STR_mptest_H01_4">
+            <English>Repeat volumes 1 and 5 from 40 m away. Write down in a note what you heard.</English>
+            <German>Wiederholt Lautstärke 1 und 5 aus 40 m Entfernung. Schreibt in eine Notiz, was ihr gehört habt.</German>
+        </Key>
+        <Key ID="STR_mptest_H01_expected">
+            <English>At 5 m you hear every volume, and each one is louder than the one before. At 40 m you hear volume 5 but not volume 1.</English>
+            <German>Aus 5 m hört man jede Lautstärke, und jede ist lauter als die davor. Aus 40 m hört man Lautstärke 5, aber nicht 1.</German>
+        </Key>
+        <Key ID="STR_mptest_H01_question">
+            <English>What did you hear next to the phone?</English>
+            <German>Was hast du neben dem Telefon gehört?</German>
+        </Key>
+        <Key ID="STR_mptest_H01_louder">
+            <English>All five, louder each time</English>
+            <German>Alle fünf, jedes Mal lauter</German>
+        </Key>
+        <Key ID="STR_mptest_H01_same">
+            <English>All five, equally loud</English>
+            <German>Alle fünf, gleich laut</German>
+        </Key>
+        <Key ID="STR_mptest_H01_some">
+            <English>Only some of them</English>
+            <German>Nur manche</German>
+        </Key>
+        <Key ID="STR_mptest_H01_nothing">
+            <English>Nothing</English>
+            <German>Nichts</German>
+        </Key>
+        <Key ID="STR_mptest_H02_title">
+            <English>Ringing in a moving vehicle</English>
+            <German>Klingeln im fahrenden Fahrzeug</German>
+        </Key>
+        <Key ID="STR_mptest_H02_why">
+            <English>A sound in the world would stay behind the vehicle, so ringing works differently inside.</English>
+            <German>Ein Ton in der Welt würde hinter dem Fahrzeug zurückbleiben, darum klingelt es innen anders.</German>
+        </Key>
+        <Key ID="STR_mptest_H02_who">
+            <English>3 players: 2 in the vehicle, 1 who calls</English>
+            <German>3 Spieler: 2 im Fahrzeug, 1 ruft an</German>
+        </Key>
+        <Key ID="STR_mptest_H02_1">
+            <English>Two players get into the vehicle at the marker of this task.</English>
+            <German>Zwei Spieler steigen in das Fahrzeug an der Markierung dieser Aufgabe.</German>
+        </Key>
+        <Key ID="STR_mptest_H02_2">
+            <English>Drive fast. The third player calls the passenger.</English>
+            <German>Fahrt schnell. Der dritte Spieler ruft den Beifahrer an.</German>
+        </Key>
+        <Key ID="STR_mptest_H02_3">
+            <English>Do it again with the volumes 1 and 5 on the phone of the passenger.</English>
+            <German>Wiederholt das mit Lautstärke 1 und 5 am Telefon des Beifahrers.</German>
+        </Key>
+        <Key ID="STR_mptest_H02_expected">
+            <English>Both in the vehicle hear the whole tone, louder with volume 5.</English>
+            <German>Beide im Fahrzeug hören den ganzen Ton, bei Lautstärke 5 lauter.</German>
+        </Key>
+        <Key ID="STR_mptest_H02_question">
+            <English>What did you hear in the vehicle?</English>
+            <German>Was hast du im Fahrzeug gehört?</German>
+        </Key>
+        <Key ID="STR_mptest_H02_all">
+            <English>The whole tone</English>
+            <German>Den ganzen Ton</German>
+        </Key>
+        <Key ID="STR_mptest_H02_behind">
+            <English>It stayed behind or faded</English>
+            <German>Er blieb zurück oder wurde leiser</German>
+        </Key>
+        <Key ID="STR_mptest_H02_some">
+            <English>Only one volume</English>
+            <German>Nur eine Lautstärke</German>
+        </Key>
+        <Key ID="STR_mptest_H02_nothing">
+            <English>Nothing</English>
+            <German>Nichts</German>
+        </Key>
+        <Key ID="STR_mptest_H03_title">
+            <English>Vibration</English>
+            <German>Vibration</German>
+        </Key>
+        <Key ID="STR_mptest_H03_why">
+            <English>Only somebody right next to the phone should notice the vibration.</English>
+            <German>Die Vibration soll nur bemerken, wer direkt neben dem Telefon steht.</German>
+        </Key>
+        <Key ID="STR_mptest_H03_who">
             <English>2 players</English>
             <German>2 Spieler</German>
         </Key>
-        <Key ID="STR_mptest_X02_1">
-            <English>One player walks to the flag.</English>
-            <German>Ein Spieler geht zur Flagge.</German>
+        <Key ID="STR_mptest_H03_1">
+            <English>One player opens the phone, presses the left key below the display, goes to 'Volume' and sets 'Vibrate'.</English>
+            <German>Ein Spieler öffnet das Telefon, drückt die linke Taste unter dem Display, geht auf 'Lautstärke' und stellt 'Vibration' ein.</German>
         </Key>
-        <Key ID="STR_mptest_X02_2">
-            <English>Both look at it and compare: is it up or down?</English>
-            <German>Beide sehen hin und vergleichen: ist sie oben oder unten?</German>
+        <Key ID="STR_mptest_H03_2">
+            <English>The other one stands right next to them and calls. Then they go 5 m away and call again. Both listen.</English>
+            <German>Der andere stellt sich direkt daneben und ruft an. Dann geht er 5 m weg und ruft noch einmal an. Beide hören hin.</German>
         </Key>
-        <Key ID="STR_mptest_X02_expected">
-            <English>Both see the same.</English>
-            <German>Beide sehen dasselbe.</German>
+        <Key ID="STR_mptest_H03_expected">
+            <English>The player with the phone hears it vibrate and sees the caller on the screen, there is no hint. The other one only hears it from right next to them.</English>
+            <German>Der Spieler mit dem Telefon hört die Vibration und sieht den Anrufer auf dem Display, es erscheint kein Hinweis. Der andere hört sie nur direkt daneben.</German>
         </Key>
-        <Key ID="STR_mptest_X02_question">
-            <English>Did both of you see the same?</English>
-            <German>Habt ihr beide dasselbe gesehen?</German>
+        <Key ID="STR_mptest_H03_question">
+            <English>Who heard the vibration from 5 m away?</English>
+            <German>Wer hat die Vibration aus 5 m Entfernung gehört?</German>
+        </Key>
+        <Key ID="STR_mptest_H03_holder">
+            <English>Only the one with the phone</English>
+            <German>Nur der mit dem Telefon</German>
+        </Key>
+        <Key ID="STR_mptest_H03_both">
+            <English>Both</English>
+            <German>Beide</German>
+        </Key>
+        <Key ID="STR_mptest_H03_nobody">
+            <English>Nobody</English>
+            <German>Niemand</German>
+        </Key>
+        <Key ID="STR_mptest_H04_title">
+            <English>Keys with the mouse</English>
+            <German>Tasten mit der Maus</German>
+        </Key>
+        <Key ID="STR_mptest_H04_why">
+            <English>Fast clicks on the same key are double clicks for the game, those got lost easily in other dialogs.</English>
+            <German>Schnelle Klicks auf dieselbe Taste sind für das Spiel Doppelklicks, die gehen in Dialogen leicht verloren.</German>
+        </Key>
+        <Key ID="STR_mptest_H04_who">
+            <English>1 player</English>
+            <German>1 Spieler</German>
+        </Key>
+        <Key ID="STR_mptest_H04_1">
+            <English>Open the phone: self interaction, Equipment, Mobile Phone.</English>
+            <German>Öffne das Telefon: Selbstinteraktion, Ausrüstung, Mobiltelefon.</German>
+        </Key>
+        <Key ID="STR_mptest_H04_2">
+            <English>Click 5550100 with the mouse, as fast as you can.</English>
+            <German>Klicke mit der Maus 5550100, so schnell du kannst.</German>
+        </Key>
+        <Key ID="STR_mptest_H04_3">
+            <English>Click the green key to call it.</English>
+            <German>Klicke auf die grüne Taste, um anzurufen.</German>
+        </Key>
+        <Key ID="STR_mptest_H04_4">
+            <English>Click every other key once too, also the arrows and the delete key.</English>
+            <German>Klicke auch jede andere Taste einmal, auch die Pfeile und die Löschtaste.</German>
+        </Key>
+        <Key ID="STR_mptest_H04_expected">
+            <English>Every click counts exactly once, the clicked key lights up, and the call ends with 'Connected'.</English>
+            <German>Jeder Klick zählt genau einmal, die angeklickte Taste leuchtet auf, und der Anruf endet mit 'Verbunden'.</German>
+        </Key>
+        <Key ID="STR_mptest_H04_question">
+            <English>How did the clicks work?</English>
+            <German>Wie haben die Klicks funktioniert?</German>
+        </Key>
+        <Key ID="STR_mptest_H04_all">
+            <English>Every click counted once</English>
+            <German>Jeder Klick zählte einmal</German>
+        </Key>
+        <Key ID="STR_mptest_H04_missing">
+            <English>Some clicks were lost</English>
+            <German>Manche Klicks gingen verloren</German>
+        </Key>
+        <Key ID="STR_mptest_H04_twice">
+            <English>Some clicks counted twice</English>
+            <German>Manche Klicks zählten doppelt</German>
+        </Key>
+        <Key ID="STR_mptest_H04_wrong">
+            <English>Another key reacted</English>
+            <German>Eine andere Taste reagierte</German>
+        </Key>
+        <Key ID="STR_mptest_H05_title">
+            <English>German texts on the screen</English>
+            <German>Deutsche Texte auf dem Bildschirm</German>
+        </Key>
+        <Key ID="STR_mptest_H05_why">
+            <English>German words are longer and the screen of the phone is small.</English>
+            <German>Deutsche Wörter sind länger, und der Bildschirm des Telefons ist klein.</German>
+        </Key>
+        <Key ID="STR_mptest_H05_who">
+            <English>1 player with the game in German</English>
+            <German>1 Spieler mit deutschem Spiel</German>
+        </Key>
+        <Key ID="STR_mptest_H05_1">
+            <English>Open the phone, press the left key below the display and scroll through all menu items. Open the messages and look at the first entry. Go through all ringtones and volumes.</English>
+            <German>Öffne das Telefon, drücke die linke Taste unter dem Display und blättere durch alle Menüpunkte. Öffne die Nachrichten und sieh dir den ersten Eintrag an. Gehe alle Klingeltöne und Lautstärken durch.</German>
+        </Key>
+        <Key ID="STR_mptest_H05_2">
+            <English>Call 999999 and 5550100, and look at the text during and after the call.</English>
+            <German>Rufe 999999 und 5550100 an und sieh dir den Text während und nach dem Anruf an.</German>
+        </Key>
+        <Key ID="STR_mptest_H05_3">
+            <English>Let somebody call you, then look at the start screen and the call list.</English>
+            <German>Lass dich anrufen und sieh dir dann den Startbildschirm und die Anrufliste an.</German>
+        </Key>
+        <Key ID="STR_mptest_H05_expected">
+            <English>No text is cut off, overlaps another one or leaves the screen. Umlauts look right.</English>
+            <German>Kein Text ist abgeschnitten, überdeckt einen anderen oder ragt aus dem Bildschirm. Umlaute stimmen.</German>
+        </Key>
+        <Key ID="STR_mptest_H05_question">
+            <English>Did every text fit?</English>
+            <German>Haben alle Texte gepasst?</German>
+        </Key>
+        <Key ID="STR_mptest_H06_title">
+            <English>Home key</English>
+            <German>Pos1-Taste</German>
+        </Key>
+        <Key ID="STR_mptest_H06_why">
+            <English>The key for handheld devices should work for the phone like it does for GPS devices.</English>
+            <German>Die Taste für Handgeräte soll beim Telefon so funktionieren wie bei GPS-Geräten.</German>
+        </Key>
+        <Key ID="STR_mptest_H06_who">
+            <English>1 player</English>
+            <German>1 Spieler</German>
+        </Key>
+        <Key ID="STR_mptest_H06_1">
+            <English>Press Home (or your own key for handheld devices). The phone opens.</English>
+            <German>Drücke Pos1 (oder deine eigene Taste für Handgeräte). Das Telefon öffnet sich.</German>
+        </Key>
+        <Key ID="STR_mptest_H06_2">
+            <English>Press it again. The phone closes.</English>
+            <German>Drücke sie noch einmal. Das Telefon schließt sich.</German>
+        </Key>
+        <Key ID="STR_mptest_H06_3">
+            <English>Do it again five times quickly, and once while a call is running.</English>
+            <German>Mach das noch fünfmal schnell hintereinander und einmal während eines Anrufs.</German>
+        </Key>
+        <Key ID="STR_mptest_H06_expected">
+            <English>Every press opens or closes the phone, never both. The call ends when the phone closes.</English>
+            <German>Jeder Druck öffnet oder schließt das Telefon, nie beides. Der Anruf endet, wenn das Telefon zugeht.</German>
+        </Key>
+        <Key ID="STR_mptest_H06_question">
+            <English>Did it open and close every time?</English>
+            <German>Ging es jedes Mal auf und zu?</German>
         </Key>
     </Package>
 </Project>

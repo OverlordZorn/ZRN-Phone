@@ -1,20 +1,12 @@
 #define COMPONENT phone
 #define COMPONENT_BEAUTIFIED Phone
 
-// Items, functions, events, settings and paths keep the names they have in the pull request for ACE3 (ace_phone),
-// so that missions still work if the phone becomes a part of ACE3. Only the classes in CfgPatches are different:
-// ACE3 shows an error for addons that start with "ace_" and don't have its version
-#define MAINPREFIX z
-#define PREFIX ace
-#define PATCH_NAME DOUBLES(acex,COMPONENT)
-#define SUBPATCH_NAME TRIPLES(acex,COMPONENT,SUBCOMPONENT)
-
-#include "\z\acex\addons\main\script_version.hpp"
+#include "\z\zrn\addons\main\script_mod.hpp"
 
 #ifdef SUBCOMPONENT_BEAUTIFIED
-    #define COMPONENT_NAME QUOTE(ACEX - COMPONENT_BEAUTIFIED - SUBCOMPONENT_BEAUTIFIED)
+    #define COMPONENT_NAME QUOTE(ZRN - COMPONENT_BEAUTIFIED - SUBCOMPONENT_BEAUTIFIED)
 #else
-    #define COMPONENT_NAME QUOTE(ACEX - COMPONENT_BEAUTIFIED)
+    #define COMPONENT_NAME QUOTE(ZRN - COMPONENT_BEAUTIFIED)
 #endif
 
 // #define DEBUG_MODE_FULL
@@ -29,9 +21,9 @@
     #define DEBUG_SETTINGS DEBUG_SETTINGS_PHONE
 #endif
 
-#include "\z\acex\addons\main\script_macros_ace.hpp"
+#include "\z\zrn\addons\main\script_macros.hpp"
 
-#define PHONE_CLASS "ACE_Phone"
+#define PHONE_CLASS "ZRN_Phone"
 #define PHONE_MAX_DEVICES 999
 // Only for phones the player carries
 #define IS_ON(DEVICE) ((GVAR(carried) getOrDefault [DEVICE, []]) param [5, true])
@@ -47,7 +39,7 @@
 #define REQUEST_TIMEOUT 5
 
 // Phones are not swapped while an arsenal is open
-#define ARSENAL_OPEN (GVAR(arsenalOpen) || {EGVAR(common,blockItemReplacement)})
+#define ARSENAL_OPEN (GVAR(arsenalOpen) || {ACEGVAR(common,blockItemReplacement)})
 
 #define NUMBER_MODE_PERSONAL 0
 #define NUMBER_MODE_RANDOM 1
@@ -209,3 +201,11 @@
 #define IDC_FIELD 60
 #define IDC_KEYS 100
 #define IDC_KEYS_GLOW 200
+
+#define RING_PAUSE 1 // Seconds between two rings of an explosive, ringtones of the phone already have one
+
+// Attributes of Zeus, same as in ACE Zeus
+#define SIZEX ((safeZoneW / safeZoneH) min 1.2)
+#define SIZEY (SIZEX / 1.2)
+#define W_PART(num) (num * (SIZEX / 40))
+#define H_PART(num) (num * (SIZEY / 25))

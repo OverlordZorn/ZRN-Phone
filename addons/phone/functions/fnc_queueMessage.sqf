@@ -14,7 +14,7 @@
  * None
  *
  * Example:
- * ["12345678", "HQ", "Return to base"] call ace_phone_fnc_queueMessage
+ * ["12345678", "HQ", "Return to base"] call zrn_phone_fnc_queueMessage
  *
  * Public: No
  */

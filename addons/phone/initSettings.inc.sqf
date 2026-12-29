@@ -1,4 +1,4 @@
-private _category = [LELSTRING(common,ACEKeybindCategoryEquipment), LLSTRING(DisplayName)];
+private _category = [LACELSTRING(common,ACEKeybindCategoryEquipment), LLSTRING(DisplayName)];
 
 [
     QGVAR(numberMode), "LIST",
@@ -10,7 +10,7 @@ private _category = [LELSTRING(common,ACEKeybindCategoryEquipment), LLSTRING(Dis
         0
     ],
     true, // isGlobal
-    {[QGVAR(numberMode), _this] call EFUNC(common,cbaSettings_settingChanged)},
+    {[QGVAR(numberMode), _this] call ACEFUNC(common,cbaSettings_settingChanged)},
     true // Needs mission restart
 ] call CBA_fnc_addSetting;
 
@@ -20,7 +20,7 @@ private _category = [LELSTRING(common,ACEKeybindCategoryEquipment), LLSTRING(Dis
     _category,
     [20, 500, 160, -1], // Whole numbers
     true, // isGlobal
-    {[QGVAR(messageLength), _this] call EFUNC(common,cbaSettings_settingChanged)}
+    {[QGVAR(messageLength), _this] call ACEFUNC(common,cbaSettings_settingChanged)}
 ] call CBA_fnc_addSetting;
 
 [
@@ -29,7 +29,7 @@ private _category = [LELSTRING(common,ACEKeybindCategoryEquipment), LLSTRING(Dis
     _category,
     [0, 60, 5, -1],
     true, // isGlobal
-    {[QGVAR(deliveryTime), _this] call EFUNC(common,cbaSettings_settingChanged)}
+    {[QGVAR(deliveryTime), _this] call ACEFUNC(common,cbaSettings_settingChanged)}
 ] call CBA_fnc_addSetting;
 
 [
@@ -38,7 +38,7 @@ private _category = [LELSTRING(common,ACEKeybindCategoryEquipment), LLSTRING(Dis
     _category,
     true,
     true, // isGlobal
-    {[QGVAR(deliveryReports), _this] call EFUNC(common,cbaSettings_settingChanged)}
+    {[QGVAR(deliveryReports), _this] call ACEFUNC(common,cbaSettings_settingChanged)}
 ] call CBA_fnc_addSetting;
 
 [
@@ -47,7 +47,7 @@ private _category = [LELSTRING(common,ACEKeybindCategoryEquipment), LLSTRING(Dis
     _category,
     [0, 60, 5, -1],
     true, // isGlobal
-    {[QGVAR(pingInterval), _this] call EFUNC(common,cbaSettings_settingChanged)}
+    {[QGVAR(pingInterval), _this] call ACEFUNC(common,cbaSettings_settingChanged)}
 ] call CBA_fnc_addSetting;
 
 [
@@ -56,7 +56,7 @@ private _category = [LELSTRING(common,ACEKeybindCategoryEquipment), LLSTRING(Dis
     _category,
     false,
     false, // isGlobal
-    {[QGVAR(directInput), _this] call EFUNC(common,cbaSettings_settingChanged)}
+    {[QGVAR(directInput), _this] call ACEFUNC(common,cbaSettings_settingChanged)}
 ] call CBA_fnc_addSetting;
 
 [
@@ -69,5 +69,23 @@ private _category = [LELSTRING(common,ACEKeybindCategoryEquipment), LLSTRING(Dis
         0
     ],
     false, // isGlobal
-    {[QGVAR(numpadLayout), _this] call EFUNC(common,cbaSettings_settingChanged)}
+    {[QGVAR(numpadLayout), _this] call ACEFUNC(common,cbaSettings_settingChanged)}
+] call CBA_fnc_addSetting;
+
+[
+    QGVAR(explosiveRingsMin), "SLIDER",
+    [LSTRING(ExplosiveRingsMin_DisplayName), LSTRING(ExplosiveRingsMin_Description)],
+    _category,
+    [1, 10, 1, -1],
+    true, // isGlobal
+    {[QGVAR(explosiveRingsMin), _this] call ACEFUNC(common,cbaSettings_settingChanged)}
+] call CBA_fnc_addSetting;
+
+[
+    QGVAR(explosiveRingsMax), "SLIDER",
+    [LSTRING(ExplosiveRingsMax_DisplayName), LSTRING(ExplosiveRingsMax_Description)],
+    _category,
+    [1, 10, 3, -1],
+    true, // isGlobal
+    {[QGVAR(explosiveRingsMax), _this] call ACEFUNC(common,cbaSettings_settingChanged)}
 ] call CBA_fnc_addSetting;

@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * [false] call ace_phone_fnc_hangUp
+ * [false] call zrn_phone_fnc_hangUp
  *
  * Public: No
  */

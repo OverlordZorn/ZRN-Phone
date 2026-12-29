@@ -13,7 +13,7 @@
  * Contacts [name, number] <ARRAY>
  *
  * Example:
- * ["ACE_Phone_1", player] call ace_phone_fnc_getContacts
+ * ["ZRN_Phone_1", player] call zrn_phone_fnc_getContacts
  *
  * Public: No
  */

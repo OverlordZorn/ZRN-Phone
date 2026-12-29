@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_reportVoiceRooms
+ * call zrn_phone_fnc_reportVoiceRooms
  *
  * Public: No
  */

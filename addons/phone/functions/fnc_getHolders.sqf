@@ -11,7 +11,7 @@
  * Players <ARRAY>
  *
  * Example:
- * ["12345678"] call ace_phone_fnc_getHolders
+ * ["12345678"] call zrn_phone_fnc_getHolders
  *
  * Public: No
  */
@@ -25,6 +25,6 @@ private _device = _sim get "device";
 private _lastHolder = _sim get "holder";
 
 allUnits select {
-    _x call EFUNC(common,isPlayer) &&
+    _x call ACEFUNC(common,isPlayer) &&
     {_device in (items _x) || {_x == _lastHolder && {PHONE_CLASS in (items _x)}}}
 } // return

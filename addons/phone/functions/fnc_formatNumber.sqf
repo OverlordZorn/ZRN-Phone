@@ -10,7 +10,7 @@
  * Formatted number <STRING>
  *
  * Example:
- * "12345678" call ace_phone_fnc_formatNumber
+ * "12345678" call zrn_phone_fnc_formatNumber
  *
  * Public: No
  */

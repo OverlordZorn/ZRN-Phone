@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [LOGIC, [], true] call ace_phone_fnc_moduleMessage
+ * [LOGIC, [], true] call zrn_phone_fnc_moduleMessage
  *
  * Public: No
  */

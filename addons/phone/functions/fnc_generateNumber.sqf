@@ -11,7 +11,7 @@
  * Number <STRING>
  *
  * Example:
- * [getPlayerUID player] call ace_phone_fnc_generateNumber
+ * [getPlayerUID player] call zrn_phone_fnc_generateNumber
  *
  * Public: No
  */

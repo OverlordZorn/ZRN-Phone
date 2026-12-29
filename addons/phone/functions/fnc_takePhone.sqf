@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [player, cursorObject] call ace_phone_fnc_takePhone
+ * [player, cursorObject] call zrn_phone_fnc_takePhone
  *
  * Public: No
  */

@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * ["12345678", ["HQ", "Return to base", 12, [], 0]] call ace_phone_fnc_deliverMessage
+ * ["12345678", ["HQ", "Return to base", 12, [], 0]] call zrn_phone_fnc_deliverMessage
  *
  * Public: No
  */

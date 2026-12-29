@@ -15,7 +15,7 @@
  * 1: Minute of the day <NUMBER>
  *
  * Example:
- * date call ace_phone_fnc_getDate
+ * date call zrn_phone_fnc_getDate
  *
  * Public: No
  */

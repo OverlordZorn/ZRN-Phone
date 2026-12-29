@@ -2,7 +2,7 @@
 /*
  * Author: OverlordZorn
  * Hides a phone in an object of the world, e.g. on a table. Players can take it with an interaction.
- * Use ace_phone_fnc_addContents with the returned number to fill it. Must be called on the server.
+ * Use zrn_phone_fnc_addContents with the returned number to fill it. Must be called on the server.
  *
  * Arguments:
  * 0: Object <OBJECT>
@@ -19,7 +19,7 @@
  * Number of the phone, empty if it could not be created <STRING>
  *
  * Example:
- * [cursorObject, "55501234", {hint "Found"}] call ace_phone_fnc_addPhoneObject
+ * [cursorObject, "55501234", {hint "Found"}] call zrn_phone_fnc_addPhoneObject
  *
  * Public: Yes
  */

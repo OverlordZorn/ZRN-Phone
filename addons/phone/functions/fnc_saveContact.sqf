@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * ["HQ", "5550100"] call ace_phone_fnc_saveContact
+ * ["HQ", "5550100"] call zrn_phone_fnc_saveContact
  *
  * Public: No
  */

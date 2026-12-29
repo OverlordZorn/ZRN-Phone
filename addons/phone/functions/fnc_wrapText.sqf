@@ -11,7 +11,7 @@
  * Lines <ARRAY>
  *
  * Example:
- * [toArray "Return to base", 10] call ace_phone_fnc_wrapText
+ * [toArray "Return to base", 10] call zrn_phone_fnc_wrapText
  *
  * Public: No
  */

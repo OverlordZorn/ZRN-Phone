@@ -14,7 +14,7 @@
  * Players that carry the phone <ARRAY>
  *
  * Example:
- * ["12345678", "5550123", 2] call ace_phone_fnc_addToLog
+ * ["12345678", "5550123", 2] call zrn_phone_fnc_addToLog
  *
  * Public: No
  */

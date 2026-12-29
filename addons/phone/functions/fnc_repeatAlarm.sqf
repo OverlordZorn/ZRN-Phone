@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * ["ACE_Phone_1", 1, 3] call ace_phone_fnc_repeatAlarm
+ * ["ZRN_Phone_1", 1, 3] call zrn_phone_fnc_repeatAlarm
  *
  * Public: No
  */

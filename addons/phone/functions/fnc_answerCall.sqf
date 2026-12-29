@@ -14,7 +14,7 @@
  * None
  *
  * Example:
- * [player, "ACE_Phone_1", true] call ace_phone_fnc_answerCall
+ * [player, "ZRN_Phone_1", true] call zrn_phone_fnc_answerCall
  *
  * Public: No
  */

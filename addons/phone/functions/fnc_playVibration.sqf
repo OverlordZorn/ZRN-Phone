@@ -11,7 +11,7 @@
  * Sound ID, -1 if it can't be heard <NUMBER>
  *
  * Example:
- * [player] call ace_phone_fnc_playVibration
+ * [player] call zrn_phone_fnc_playVibration
  *
  * Public: No
  */

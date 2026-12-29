@@ -14,7 +14,7 @@
  * ID of the area, -1 if it is invalid <NUMBER>
  *
  * Example:
- * [[jammer, 200, 200], 0, true, jammer] call ace_phone_fnc_addReceptionArea
+ * [[jammer, 200, 200], 0, true, jammer] call zrn_phone_fnc_addReceptionArea
  *
  * Public: Yes
  */

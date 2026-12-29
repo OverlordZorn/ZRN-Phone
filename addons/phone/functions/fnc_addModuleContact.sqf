@@ -14,7 +14,7 @@
  * None
  *
  * Example:
- * [LOGIC, 1, "HQ", "5550100"] call ace_phone_fnc_addModuleContact
+ * [LOGIC, 1, "HQ", "5550100"] call zrn_phone_fnc_addModuleContact
  *
  * Public: No
  */
@@ -30,4 +30,4 @@
             [_phone, _args select 0, _args select 1] call FUNC(addContact);
         }, [_name, _number], true] call FUNC(forEachPhone);
     }, _this] call CBA_fnc_waitAndExecute;
-}, _this] call EFUNC(common,runAfterSettingsInit);
+}, _this] call ACEFUNC(common,runAfterSettingsInit);

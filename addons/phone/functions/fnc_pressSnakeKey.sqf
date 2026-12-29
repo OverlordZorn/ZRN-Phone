@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * ["2"] call ace_phone_fnc_pressSnakeKey
+ * ["2"] call zrn_phone_fnc_pressSnakeKey
  *
  * Public: No
  */

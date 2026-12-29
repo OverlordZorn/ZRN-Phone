@@ -11,7 +11,7 @@
  * Number, empty if the unit has no phone in use <STRING>
  *
  * Example:
- * [player] call ace_phone_fnc_getNumber
+ * [player] call zrn_phone_fnc_getNumber
  *
  * Public: Yes
  */

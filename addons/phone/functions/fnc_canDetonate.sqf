@@ -14,7 +14,7 @@
  * Can be detonated <BOOL>
  *
  * Example:
- * [player, -1, cursorObject, 0, "ACE_Cellphone"] call ace_phone_fnc_canDetonate
+ * [player, -1, cursorObject, 0, "ACE_Cellphone"] call zrn_phone_fnc_canDetonate
  *
  * Public: No
  */

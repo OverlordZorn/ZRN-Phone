@@ -1,7 +1,7 @@
 /*
 * Author: Zorn
 * preInit on every machine. The server makes the id of this round: the same for every machine, so the report can tell
-* rounds in one RPT apart.
+* rounds in one RPT apart. Every machine records the events of ACE Phone that reach it.
 *
 * Arguments:
 * None

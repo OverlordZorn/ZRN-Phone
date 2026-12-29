@@ -1,19 +1,19 @@
 #include "script_component.hpp"
 
 class CfgPatches {
-    class SUBPATCH_NAME {
+    class SUBADDON {
         name = COMPONENT_NAME;
         units[] = {};
         weapons[] = {};
         requiredVersion = REQUIRED_VERSION;
-        requiredAddons[] = {QUOTE(PATCH_NAME), "crowsEW_spectrum"};
+        requiredAddons[] = {QUOTE(ADDON), "crowsEW_spectrum"};
         skipWhenMissingDependencies = 1;
         author = "OverlordZorn";
         authors[] = {"OverlordZorn"};
-        url = "https://github.com/OverlordZorn/ACEX-Phone";
+        url = "https://github.com/OverlordZorn/ZRN-Phone";
         VERSION_CONFIG;
 
-        addonRootClass = QUOTE(PATCH_NAME);
+        addonRootClass = QUOTE(ADDON);
     };
 };
 

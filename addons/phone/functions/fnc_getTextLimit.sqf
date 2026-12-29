@@ -10,7 +10,7 @@
  * Characters <NUMBER>
  *
  * Example:
- * call ace_phone_fnc_getTextLimit
+ * call zrn_phone_fnc_getTextLimit
  *
  * Public: No
  */

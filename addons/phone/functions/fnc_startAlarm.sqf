@@ -13,7 +13,7 @@
  * None
  *
  * Example:
- * ["ACE_Phone_1", "Alarm", "06:30"] call ace_phone_fnc_startAlarm
+ * ["ZRN_Phone_1", "Alarm", "06:30"] call zrn_phone_fnc_startAlarm
  *
  * Public: No
  */

@@ -11,7 +11,7 @@
  * Time, empty if it is not set <STRING>
  *
  * Example:
- * ["ACE_Phone_1", 0] call ace_phone_fnc_getAlarmText
+ * ["ZRN_Phone_1", 0] call zrn_phone_fnc_getAlarmText
  *
  * Public: No
  */

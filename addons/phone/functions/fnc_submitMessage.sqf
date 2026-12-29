@@ -14,7 +14,7 @@
  * None
  *
  * Example:
- * [player, "ACE_Phone_1", "12345678", "Hello"] call ace_phone_fnc_submitMessage
+ * [player, "ZRN_Phone_1", "12345678", "Hello"] call zrn_phone_fnc_submitMessage
  *
  * Public: No
  */

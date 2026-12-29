@@ -1,20 +1,18 @@
-// Test mission for a look around:  hemtt launch test
-// Map > Tasks lists what to look at. The list is functions\fn_tests.sqf, the texts are in stringtable.xml.
-// Read the answers afterwards:  .\tools\mptest-report.ps1 -Mission test.VR
-// What a machine can decide belongs into autotest.VR, what needs a second player into mptest.VR.
+// Test mission to play with the phone by hand:  hemtt launch default test
+// Map > Tasks lists what to try, the scroll menu starts calls and messages. The tasks are in functions\fn_tests.sqf, the texts in stringtable.xml.
+// Read the answers and the timeline afterwards:  .\tools\mptest-report.ps1 -Mission test.VR -AllSessions
 // Nothing of this mission ships in the mod.
 
+onLoadName = "ACE Phone test";
 author = "Zorn";
-mptest_logTag = "acex_TEST";
+mptest_logTag = "ZRN_PHONETEST";
 
 enableDebugConsole = 1;
-
-// no debriefing: it waits for someone to press continue
 debriefing = 0;
 
 class CfgFunctions {
     class mptest {
-        // general part, the same as in mptest.VR. Don't change it per mod
+        // general part, the same as in mptest.VR
         class framework {
             file = "framework";
             class log {};
@@ -30,15 +28,20 @@ class CfgFunctions {
             class taskText {};
             class test {};
         };
-        // CHANGE: the tasks of your mod, and what they need in the mission
         class core {
             file = "functions";
-            class back {};
-            class clean {};
             class preInit { preInit = 1; };
-            class scene {};
-            class setup {};
             class tests {};
+        };
+    };
+    class pt {
+        class core {
+            file = "functions";
+            class answer {};
+            class event {};
+            class log {};
+            class sound {};
+            class timeline {};
         };
     };
 };

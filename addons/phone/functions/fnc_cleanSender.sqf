@@ -10,7 +10,7 @@
  * Name or number that can be dialed, empty if unknown <STRING>
  *
  * Example:
- * "555 0100" call ace_phone_fnc_cleanSender
+ * "555 0100" call zrn_phone_fnc_cleanSender
  *
  * Public: No
  */

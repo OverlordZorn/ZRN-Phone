@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * call ace_phone_fnc_updatePlayerCalls
+ * call zrn_phone_fnc_updatePlayerCalls
  *
  * Public: No
  */

@@ -12,7 +12,7 @@
  * Phone was replaced <BOOL>
  *
  * Example:
- * [player, "ACE_Phone", "ACE_Phone_1"] call ace_phone_fnc_swapPhone
+ * [player, "ZRN_Phone", "ZRN_Phone_1"] call zrn_phone_fnc_swapPhone
  *
  * Public: No
  */

@@ -10,7 +10,7 @@
  * Content of the display, see FUNC(updateDisplay) <ARRAY>
  *
  * Example:
- * call ace_phone_fnc_drawSnake
+ * call zrn_phone_fnc_drawSnake
  *
  * Public: No
  */

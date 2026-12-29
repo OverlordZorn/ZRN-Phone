@@ -11,7 +11,7 @@
  * Number, empty if there is none <STRING>
  *
  * Example:
- * player call ace_phone_fnc_resolveNumber
+ * player call zrn_phone_fnc_resolveNumber
  *
  * Public: No
  */

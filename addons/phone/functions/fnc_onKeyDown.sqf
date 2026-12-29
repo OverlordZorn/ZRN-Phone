@@ -11,7 +11,7 @@
  * Key was handled <BOOL>
  *
  * Example:
- * [_display, 0x52] call ace_phone_fnc_onKeyDown
+ * [_display, 0x52] call zrn_phone_fnc_onKeyDown
  *
  * Public: No
  */

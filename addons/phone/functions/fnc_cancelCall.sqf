@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 /*
  * Author: OverlordZorn
- * Stops calls of ace_phone_fnc_callPhone that were not answered yet. Their code is not executed. Must be called on the server.
+ * Stops calls of zrn_phone_fnc_callPhone that were not answered yet. Their code is not executed. Must be called on the server.
  *
  * Arguments:
  * 0: Units, numbers or an array of them <OBJECT, STRING or ARRAY>
@@ -11,7 +11,7 @@
  * Number of calls that were stopped <NUMBER>
  *
  * Example:
- * [allPlayers, "Informant"] call ace_phone_fnc_cancelCall
+ * [allPlayers, "Informant"] call zrn_phone_fnc_cancelCall
  *
  * Public: Yes
  */
