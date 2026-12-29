@@ -5,7 +5,7 @@ A mobile phone in the style of the late 90s, for players, mission makers and Zeu
 
 # Features
 - **Calls and messages:** every phone has its own number. Call other players, write text messages with the keys of the phone or with your keyboard, and save contacts.
-- **Voice calls** with ACRE2 or TFAR.
+- **Voice calls** with ACRE2 or TFAR **(PLANNED/WIP)**
 - **Apps:** Alarm, Timer and Snake.
 - **Explosives:** works like the cellphone of ACE3. Call an explosive and it rings before it detonates.
 - **Ringtones**, volume and vibration. People nearby can hear your phone.
