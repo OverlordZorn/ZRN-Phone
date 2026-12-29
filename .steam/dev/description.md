@@ -28,4 +28,7 @@ Get the phone from the arsenal (**Phone**, in the miscellaneous items). Open it 
 # License
 GPL-2.0, like ACE3. Parts of the code and the picture of the phone were made with the help of AI.
 
-[Discord](https://discord.gg/V37bRTnbb8)
+# Links
+- [GitHub](https://github.com/OverlordZorn/ZRN-Phone), with the documentation for [players](https://github.com/OverlordZorn/ZRN-Phone/blob/main/docs/phone.md) and [mission makers](https://github.com/OverlordZorn/ZRN-Phone/blob/main/docs/framework.md)
+- [Report a bug](https://github.com/OverlordZorn/ZRN-Phone/issues)
+- [Discord](https://discord.gg/V37bRTnbb8)
